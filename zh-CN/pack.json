@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-11-23T10:47:55+08:00",
+  "generatedAt": "2026-11-23T10:51:43+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-11-23T10:47:55+08:00",
+    "generatedAt": "2026-11-23T10:51:43+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -4015,8 +4015,8 @@
         "Ja": "T.O.W.E.R.typeR",
         "Zh": "T.O.W.E.R.typeR",
         "Alias": "塔娃",
-        "Status": "blocked",
-        "Note": "按此前约定：本角色名保留原文 / 译文与原文相同（中日同形）→ 无需替换；替换动作本身会触发游戏侧异常（主角名空白同因）"
+        "Status": "pack",
+        "Note": "按约定保留原文名；加代称（塔娃）需走替换路径，若出现异常请改回 blocked"
       },
       {
         "Ja": "シリウス３（ドライ）",
@@ -4926,7 +4926,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-11-23T10:47:55+08:00",
+    "generatedAt": "2026-11-23T10:51:43+08:00",
     "entries": [
       {
         "groupId": 1,
