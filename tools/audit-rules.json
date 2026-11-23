@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-11-23",
   "note": "词表覆盖率审计规则。任何设备 pull 后运行 tools/audit_coverage.py 即可用同一套类目与排除规则复查，避免换设备漏检。",
   "categories": [
     {
@@ -282,6 +282,16 @@
       "file": "login_bonus_cell.json",
       "field": "speech_text",
       "nested": "dayData"
+    },
+    {
+      "label": "恩宠/遗物名",
+      "file": "rogue_relic_data.json",
+      "field": "name"
+    },
+    {
+      "label": "恩宠/遗物效果",
+      "file": "rogue_relic_data.json",
+      "field": "ability_text"
     }
   ],
   "skipFieldNames": [
