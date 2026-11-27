@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-27",
   "note": "词表覆盖率审计规则。任何设备 pull 后运行 tools/audit_coverage.py 即可用同一套类目与排除规则复查，避免换设备漏检。",
   "categories": [
     {
@@ -292,6 +292,76 @@
       "label": "恩宠/遗物效果",
       "file": "rogue_relic_data.json",
       "field": "ability_text"
+    },
+    {
+      "label": "专家任务标题",
+      "file": "expert_quest_data.json",
+      "field": "title"
+    },
+    {
+      "label": "特殊活动故事标题",
+      "file": "story_data_special_quest.json",
+      "field": "title"
+    },
+    {
+      "label": "活动章节名",
+      "file": "quest_chapter_data.json",
+      "field": "name"
+    },
+    {
+      "label": "特殊任务名",
+      "file": "special_quest_data.json",
+      "field": "name"
+    },
+    {
+      "label": "剧情简介·前",
+      "file": "quest_synopsis_message_data.json",
+      "field": "before_message"
+    },
+    {
+      "label": "剧情简介·后",
+      "file": "quest_synopsis_message_data.json",
+      "field": "after_message"
+    },
+    {
+      "label": "解锁内容名",
+      "file": "unlock_content_data.json",
+      "field": "content_name"
+    },
+    {
+      "label": "解锁内容说明",
+      "file": "unlock_content_data.json",
+      "field": "description_text"
+    },
+    {
+      "label": "详细信息键",
+      "file": "detail_text_data.json",
+      "field": "id"
+    },
+    {
+      "label": "页眉消息标题",
+      "file": "header_message_data.json",
+      "field": "title"
+    },
+    {
+      "label": "弹窗标题",
+      "file": "message_window_data.json",
+      "field": "title"
+    },
+    {
+      "label": "钱包名",
+      "file": "wallet_template.json",
+      "field": "wallet_name"
+    },
+    {
+      "label": "钱包说明",
+      "file": "wallet_template.json",
+      "field": "text"
+    },
+    {
+      "label": "道具显示名",
+      "file": "item_template.json",
+      "field": "display_name"
     }
   ],
   "skipFieldNames": [
