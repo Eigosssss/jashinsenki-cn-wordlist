@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-11-27T13:49:21+08:00",
+  "generatedAt": "2026-11-27T13:55:29+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-11-27T13:49:21+08:00",
+    "generatedAt": "2026-11-27T13:55:29+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -4933,7 +4933,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-11-27T13:49:21+08:00",
+    "generatedAt": "2026-11-27T13:55:29+08:00",
     "entries": [
       {
         "groupId": 1,
@@ -141591,6 +141591,96 @@
         "zh": "奇奇怪怪美食之旅",
         "status": "draft",
         "note": "2026-11-27 活动章节名"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "COMMON_NAME_INPUT_EMPTY_ALERT",
+        "ja": "未入力または、空白のみは使用できません",
+        "zh": "未输入或仅有空格时无法使用",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "COMMON_NAME_INPUT_SAME_ALERT",
+        "ja": "前回と同じ名前は使用できません",
+        "zh": "无法使用与上次相同的名称",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "ENGRAVING_LOCK_MUTATE_CONFIRM_MESSAGE",
+        "ja": "変異特性をロックしますか？\\n※変異特性は１つしかロックを行えません",
+        "zh": "要锁定变异特性吗？\\n※变异特性只能锁定1个",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "ENGRAVING_RESET_CONFIRM_MESSAGE",
+        "ja": "刻印をリセットしますか？\\n※霊譜のみ返還されます",
+        "zh": "要重置刻印吗？\\n※仅返还灵谱",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "ENGRAVING_SET_CONFIRM_MESSAGE",
+        "ja": "刻印を刻みますか？\\n<size=17>刻んだ刻印はリセットすることができます\\n刻印効果が重複した場合、数値が高い方のみ有効です</size>",
+        "zh": "要刻上刻印吗？\\n<size=17>已刻的刻印可以重置\\n刻印效果重复时，仅数值较高者有效</size>",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "GUILD_QUEST_DAILY_REWARD_RECEIVE_TITLE",
+        "ja": "ギルド毎日報酬獲得",
+        "zh": "公会每日奖励获得",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "NEWS_BULK_READ_CONFIRM_POPUP_MESSAGE",
+        "ja": "全てのお知らせを既読状態にします。\\nよろしいですか？",
+        "zh": "将把所有通知设为已读。\\n确定吗？",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "ROGUE_ORACLE_EXCEED_EFFECT_RATE",
+        "ja": "クリア時の獲得チャレンジポイント+{0}%",
+        "zh": "通关时获得的挑战点数+{0}%",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "ROGUE_RUN_SKIP_CONFIRM",
+        "ja": "{0}を消費して決戦をスキップしますか？\n難易度を選択してスキップできます",
+        "zh": "要消耗{0}跳过决战吗？\n可选择难度进行跳过",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "SELECT_GACHA_PICKUP_SELECT_TEXT",
+        "ja": "ピックアップ対象を選択してください",
+        "zh": "请选择精选对象",
+        "status": "draft",
+        "note": "2026-11-27 message/ 目录 UI 消息"
       }
     ]
   }
