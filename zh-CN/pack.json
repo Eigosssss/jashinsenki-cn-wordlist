@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-11-27T13:55:29+08:00",
+  "generatedAt": "2026-11-27T14:05:56+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-11-27T13:55:29+08:00",
+    "generatedAt": "2026-11-27T14:05:56+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -4933,7 +4933,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-11-27T13:55:29+08:00",
+    "generatedAt": "2026-11-27T14:05:56+08:00",
     "entries": [
       {
         "groupId": 1,
@@ -141681,6 +141681,519 @@
         "zh": "请选择精选对象",
         "status": "draft",
         "note": "2026-11-27 message/ 目录 UI 消息"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "なんでも知っている、大好きなお姉様！\n少し過保護だけど――でも、いつだって一番優しい。",
+        "zh": "什么都知道、最喜欢的大姐姐！\n虽然有点过度保护——但总是最温柔的。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "（白ザコの後ろにこんなのいるとか聞いてないケド！？\nどーすんのコレぇ……！？）",
+        "zh": "（白杂鱼后面居然有这种东西，我可没听说啊！？\n这要怎么办啦……！？）",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "命を救ってくれた主人。\n生涯をかけてその恩に報いなければならない。",
+        "zh": "救了我性命的主人。\n必须倾尽一生报答这份恩情。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "祖たる因子を同じくする者。\n弁舌などに価値はない。行動で示してみせろ。",
+        "zh": "与我同持祖先因子之人。\n口舌毫无价值。用行动证明给我看。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "他人と思えないんだよなー。\n今度一緒に遊ばん？　耐砂性のコントローラー貸すぜ？",
+        "zh": "总觉得不像是外人啊。\n下次一起玩不？　借你耐沙性的手柄哦？",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "あの隙のない動き、見覚えあるような……。\nなんかアイツには負けたくない気がするッ！",
+        "zh": "那毫无破绽的动作，好像在哪儿见过……。\n总觉得不想输给那家伙！",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "活きる意味を採掘に置いた住人の典型。\n何かを生み出そうとするだけ、\n存在意義はあるのかもしれないわね。",
+        "zh": "把生存意义寄托于采掘的居民典型。\n只要还想着创造出什么，\n或许就还有存在的意义吧。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "活きる意味を闘争に置いた住人の典型。\n破壊することで存在意義を示すというのは、\n分からなくもないけど、それだけじゃあね。",
+        "zh": "把生存意义寄托于争斗的居民典型。\n靠破坏来彰显存在意义，\n也不是不能理解，但仅此而已呢。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "ただそこに有ることが存在意義という意味では、\n私たちのことを最も理解してるのは結局、\nクトゥグアという邪神なのかもしれないわね。",
+        "zh": "若说仅仅存在本身就是意义，\n那么最理解我们的，说到底，\n或许正是克图格亚这位邪神吧。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "目を背けていても、偽りではないのです。\n信じてほしいとは申せませんが……。",
+        "zh": "即便移开目光，那也并非虚假。\n虽然不敢奢求您相信……。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "よくお世話になっていた神官であり、現少女隊員。\n迷いながらも前へ進む、とても立派な方です。とても――。",
+        "zh": "曾受其诸多照顾的神官，亦是现少女队队员。\n虽心怀迷惘仍前行，是位非常出色的人。非常——。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "あなたの宝石は、私の水晶とどこか似ているようです。\n扱いの指針を示せればよいのですが。",
+        "zh": "您的宝石，与我的水晶似乎有几分相似。\n若能为您指明对待的方式就好了。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "なんだか楽しそうなやつだナ。\nぼくらと遊ぶカ？",
+        "zh": "好像挺有趣的家伙啊。\n要和我们玩吗？",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "ぼくたちも命令に従う。\nでも、別にそれが面白いとか大事とかは思わないナ。",
+        "zh": "我们也会服从命令。\n但也不觉得那有什么有趣或重要的啊。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "さっき、めちゃくちゃ睨まれた。\nぼくらは悪いことしてないのにナ。",
+        "zh": "刚才被狠狠地瞪了。\n明明我们什么都没做错啊。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "食べ物に困っている方のために、お祈りをしていた。\nあたしはお祈りより教会の燭台が欲しいですねぇ。",
+        "zh": "正在为食物匮乏的人们祈祷。\n比起祈祷，我倒更想要教会的烛台呢～。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "たんぽぽ急便には、時々お世話になってますぅ。\nいい品物を速く届けてくれるんですよ。",
+        "zh": "蒲公英急便时常关照我们呢～。\n能把好东西快速送到哦。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "展示室を出禁になりました……。",
+        "zh": "被禁止进入展示室了……。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "よく依頼をくれるご贔屓さん。\nちょっと変人だけど、知らない自然に分け入って、\n知らない動植物に触れられるのは楽しい。",
+        "zh": "常给我委托的老主顾。\n虽然有点怪人，但能深入未知的自然、\n接触未知的动植物，还是很开心的。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "たまに依頼をくれるご贔屓さん。\n遺跡を探検するのは得意ではないけど、\nたまにはいい刺激になってるかな？",
+        "zh": "偶尔给我委托的老主顾。\n虽然不擅长探索遗迹，\n但偶尔也算是不错的刺激吧？",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "可愛い可愛い末の妹。頑張っていて偉いけど、\n怖い目に遭っていないか気が気でない。",
+        "zh": "可爱可爱的幺妹。努力又了不起，\n但总担心她有没有遇上可怕的事。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "大切な家族（メイド）。とても頑張っていて偉いけど、\n少しは自分のためにも生きてほしい。",
+        "zh": "重要的家人（女仆）。非常努力又了不起，\n但希望她也能稍微为自己而活。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "アーカムという家は統べるに広大だ。\nそこに住む家族のひとりとして、ぜひ力になりたい。",
+        "zh": "阿卡姆这个家，要治理起来实在广阔。\n作为住在那里的家人之一，我很想出一份力。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "立派な佇まいをしている。\nぜひ屋敷としての良き在り様について議論したいところ。",
+        "zh": "气派的容姿。\n真想就宅邸应有的良好样貌好好讨论一番。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "めっちゃ可愛い声だよね♪\nみんなが虜になるの、わかるな～。",
+        "zh": "声音超可爱的呢♪\n大家都被迷住，我完全懂～。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "ダウナーな歌姫っていいよね。アタシも好きになっちゃう。\nルルカと一緒にカルコサに来てくれたり……はないかな。",
+        "zh": "阴郁系歌姬真不错呢。连我都要喜欢上了。\n要是能和露露卡一起来卡尔科萨……会不会有呢。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "波長が合いそうな気がするんだけど……\n無茶してないか心配だなぁ。",
+        "zh": "总觉得挺合得来的……\n担心她有没有在勉强自己啊。",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "『カルコサの最高神。\nその御言葉、思し召しは絶対のもの』",
+        "zh": "『卡尔科萨的最高神。\n其言语、其心意皆为绝对』",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "『たまに貴賓席でご観覧になっています。\nとても和やかな時間を過ごされているようです』",
+        "zh": "『偶尔会到贵宾席观览。\n似乎度过了非常和煦的时光』",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "『羊飼いの演目は、お気に召さなかったようです。\nまた別の日に足を運んでいただきたいですね』",
+        "zh": "『牧羊人的剧目似乎不合心意。\n希望您改日再来赏光呢』",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "『一心に、在るがままの信心を貫き通せるお姿は、\n他の何にも代えがたいものです』",
+        "zh": "『专心一意、贯彻本心信仰的身姿，\n是任何事物都无法替代的』",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "ヤバい！？",
+        "zh": "糟了！？",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "後ろめたさ",
+        "zh": "内疚",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "connection",
+        "key": "",
+        "ja": "ご贔屓さん",
+        "zh": "老主顾",
+        "status": "draft",
+        "note": "2026-11-27 角色关系"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "受けてたつ\n30%の確率でアポカリプスコインを500、アーティファクトを1つ獲得",
+        "zh": "接受挑战\n30%概率获得500末日币、1件神器",
+        "status": "draft",
+        "note": "2026-11-27 rogue_event_story_data.json :: label"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "少しだけコインを投げる\n城壁の耐久力を50%回復",
+        "zh": "投少量金币\n城墙耐久恢复50%",
+        "status": "draft",
+        "note": "2026-11-27 rogue_event_story_data.json :: label"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "大量のコインを投げる\n城壁の耐久力を100%回復",
+        "zh": "投大量金币\n城墙耐久恢复100%",
+        "status": "draft",
+        "note": "2026-11-27 rogue_event_story_data.json :: label"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "成り行きを見守る\nアーティファクトを1つ獲得",
+        "zh": "静观其变\n获得1件神器",
+        "status": "draft",
+        "note": "2026-11-27 rogue_event_story_data.json :: label"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "適当に頷く\nアーティファクトを2つ獲得",
+        "zh": "随意点头\n获得2件神器",
+        "status": "draft",
+        "note": "2026-11-27 rogue_event_story_data.json :: label"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー内で初めて1050階をクリア",
+        "zh": "服务器内首次通关1050层",
+        "status": "draft",
+        "note": "2026-11-27 progress_reward_table_data.json :: Message"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "悪夢の宿舎バフ(プレイヤー)_ドリーム",
+        "zh": "噩梦宿舍增益(玩家)_梦境",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "猶予時間①_ドリーム",
+        "zh": "宽限时间①_梦境",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "悪夢の宿舎バフ(敵側)_ドリーム",
+        "zh": "噩梦宿舍增益(敌方)_梦境",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "猶予時間②_ドリーム",
+        "zh": "宽限时间②_梦境",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "悪夢の宿舎バフ(プレイヤー)_ファンタズマ",
+        "zh": "噩梦宿舍增益(玩家)_幻影",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "猶予時間①_ファンタズマ",
+        "zh": "宽限时间①_幻影",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "悪夢の宿舎バフ(敵側)_ファンタズマ",
+        "zh": "噩梦宿舍增益(敌方)_幻影",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "猶予時間②_ファンタズマ",
+        "zh": "宽限时间②_幻影",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "悪夢の宿舎バフ(プレイヤー)_ナイトメア",
+        "zh": "噩梦宿舍增益(玩家)_噩梦",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "猶予時間①_ナイトメア",
+        "zh": "宽限时间①_噩梦",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "悪夢の宿舎バフ(敵側)_ナイトメア",
+        "zh": "噩梦宿舍增益(敌方)_噩梦",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "猶予時間②_ナイトメア",
+        "zh": "宽限时间②_噩梦",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "耐性50持ち防御(test)",
+        "zh": "持有耐性50防御(test)",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "2回でスタン魔導兵(test)",
+        "zh": "两击眩晕魔导兵(test)",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "自身スタン防御(test)",
+        "zh": "自身眩晕防御(test)",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "2回で狂気魔導兵(test)",
+        "zh": "两击疯狂魔导兵(test)",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
+      },
+      {
+        "domain": "ui",
+        "kind": "name",
+        "key": "",
+        "ja": "スコーピー・ヴァオ",
+        "zh": "斯科比·瓦奥",
+        "status": "draft",
+        "note": "2026-11-27 enemy/*.json :: charaName"
       }
     ]
   }
