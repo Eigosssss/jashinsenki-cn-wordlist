@@ -396,6 +396,231 @@
       "label": "敌人名",
       "dir": "enemy",
       "field": "charaName"
+    },
+    {
+      "label": "交流台词",
+      "file": "unit_emote_data.json",
+      "field": "message",
+      "nested": "data"
+    },
+    {
+      "label": "任务条件",
+      "file": "mission_data.json",
+      "field": "text"
+    },
+    {
+      "label": "任务目标",
+      "file": "mission_data.json",
+      "field": "target"
+    },
+    {
+      "label": "装备名",
+      "file": "equipment.json",
+      "field": "name"
+    },
+    {
+      "label": "装备说明",
+      "file": "equipment.json",
+      "field": "text"
+    },
+    {
+      "label": "Roguelike总奖励说明",
+      "file": "rogue_total_reward_data.json",
+      "field": "text"
+    },
+    {
+      "label": "教程对话",
+      "file": "tutorial_message_data.json",
+      "field": "message"
+    },
+    {
+      "label": "Roguelike神谕技能说明",
+      "file": "rogue_oracle_skill_data.json",
+      "field": "text"
+    },
+    {
+      "label": "Roguelike神谕技能名",
+      "file": "rogue_oracle_skill_data.json",
+      "field": "name"
+    },
+    {
+      "label": "Roguelike神谕天赋说明",
+      "file": "rogue_oracle_talent_data.json",
+      "field": "text"
+    },
+    {
+      "label": "职业名",
+      "file": "job_data.json",
+      "field": "name"
+    },
+    {
+      "label": "通行证奖励说明",
+      "file": "bonus_pass_track_reward_data.json",
+      "field": "box_message"
+    },
+    {
+      "label": "通行证任务备注",
+      "file": "bonus_pass_mission.json",
+      "field": "memo"
+    },
+    {
+      "label": "Roguelike遗物技能名",
+      "file": "rogue_relic_skill_data.json",
+      "field": "name"
+    },
+    {
+      "label": "Roguelike任务说明",
+      "file": "rogue_quest_data.json",
+      "field": "text"
+    },
+    {
+      "label": "Roguelike加成说明",
+      "file": "rogue_bonus_data.json",
+      "field": "text"
+    },
+    {
+      "label": "Roguelike关卡说明",
+      "file": "rogue_stage_data.json",
+      "field": "text",
+      "nested": "stages"
+    },
+    {
+      "label": "Roguelike关卡名",
+      "file": "rogue_stage_data.json",
+      "field": "name",
+      "nested": "stages"
+    },
+    {
+      "label": "Roguelike技能树名",
+      "file": "rogue_skill_tree_data.json",
+      "field": "name"
+    },
+    {
+      "label": "Roguelike格子标题",
+      "file": "rogue_cell_info_data.json",
+      "field": "title"
+    },
+    {
+      "label": "Roguelike格子说明",
+      "file": "rogue_cell_info_data.json",
+      "field": "text"
+    },
+    {
+      "label": "Roguelike静态增益说明",
+      "file": "rogue_static_buff_type_data.json",
+      "field": "text"
+    },
+    {
+      "label": "Roguelike主题名",
+      "file": "rogue_theme_data.json",
+      "field": "name"
+    },
+    {
+      "label": "Roguelike主题说明",
+      "file": "rogue_theme_data.json",
+      "field": "text"
+    },
+    {
+      "label": "UI消息标题",
+      "file": "message_data.json",
+      "field": "title"
+    },
+    {
+      "label": "帮助窗口标题",
+      "file": "help_window_data.json",
+      "field": "title"
+    },
+    {
+      "label": "语音标题",
+      "file": "sound_voice_data.json",
+      "field": "title"
+    },
+    {
+      "label": "任务分类标题",
+      "file": "mission_category_collective_data.json",
+      "field": "title"
+    },
+    {
+      "label": "章节标题",
+      "file": "quest_chapter_data.json",
+      "field": "title"
+    },
+    {
+      "label": "商店标签",
+      "file": "shop_tab.json",
+      "field": "tab_name"
+    },
+    {
+      "label": "其他钱包名",
+      "file": "other_wallet.json",
+      "field": "Name"
+    },
+    {
+      "label": "其他钱包说明",
+      "file": "other_wallet.json",
+      "field": "Text"
+    },
+    {
+      "label": "玩家增益标题",
+      "file": "player_benefit_type_data.json",
+      "field": "title"
+    },
+    {
+      "label": "战斗事件名",
+      "file": "battle_event.json",
+      "field": "name"
+    },
+    {
+      "label": "探索名",
+      "file": "explore.json",
+      "field": "name"
+    },
+    {
+      "label": "好感解锁名",
+      "file": "likeability_unlock_data.json",
+      "field": "Name",
+      "nested": "Datas"
+    },
+    {
+      "label": "弹窗确认文本",
+      "file": "message_window_data.json",
+      "field": "yes_text"
+    },
+    {
+      "label": "皮肤名",
+      "file": "unit_skin_data.json",
+      "field": "name"
+    },
+    {
+      "label": "活动列表名",
+      "file": "event_list_data.json",
+      "field": "name"
+    },
+    {
+      "label": "特性标签",
+      "file": "trait_tag.json",
+      "field": "name"
+    },
+    {
+      "label": "势力名",
+      "file": "faction_data.json",
+      "field": "name"
+    },
+    {
+      "label": "装备稀有度名",
+      "file": "gear_rarity.json",
+      "field": "name"
+    },
+    {
+      "label": "图鉴获取方式",
+      "file": "picturebook_data.json",
+      "field": "acquireMethod"
+    },
+    {
+      "label": "卡池内部编号",
+      "file": "gacha_data.json",
+      "field": "title",
+      "excluded": true
     }
   ],
   "skipFieldNames": [
