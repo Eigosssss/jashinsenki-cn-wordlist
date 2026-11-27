@@ -79,6 +79,43 @@ def main():
 
     results = []
     for c in cats:
+        # 两种数据形态：
+        #   1) data/xxx.json 里的 {records:[{field: ...}]}（可带 nested）
+        #   2) 目录形态：message/*.json 每个文件是 {m_Name, m_value}（dir 键）
+        if c.get("dir"):
+            dir_path = os.path.join(a.master, "MasterData", c["dir"]) if os.path.isdir(
+                os.path.join(a.master, "MasterData", c["dir"])) else os.path.join(a.master, c["dir"])
+            if not os.path.isdir(dir_path):
+                continue
+            field = c["field"]
+            vals, seen = [], set()
+            for fp in sorted(glob.glob(os.path.join(dir_path, "*.json"))):
+                try:
+                    with open(fp, encoding="utf-8") as f:
+                        d = json.load(f)
+                except Exception:
+                    continue
+                v = d.get(field) if isinstance(d, dict) else None
+                if not isinstance(v, str) or field in skip_fields:
+                    continue
+                v = v.strip()
+                if not v or v.startswith(skip_prefix) or ph.search(v):
+                    continue
+                if not re.search(r"[ぁ-んァ-ヶ]", v):
+                    continue
+                if v in seen:
+                    continue
+                seen.add(v)
+                vals.append(v)
+            miss = [v for v in vals if norm(v) not in have]
+            results.append({
+                "category": c["label"], "file": c["dir"] + "/*.json", "field": field,
+                "excluded": bool(c.get("excluded")),
+                "total": len(vals), "covered": len(vals) - len(miss), "missing": len(miss),
+                "samples": miss[:8],
+            })
+            continue
+
         path = os.path.join(data_dir, c["file"])
         if not os.path.exists(path):
             continue

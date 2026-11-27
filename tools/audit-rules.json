@@ -362,6 +362,11 @@
       "label": "道具显示名",
       "file": "item_template.json",
       "field": "display_name"
+    },
+    {
+      "label": "UI消息常量",
+      "dir": "message",
+      "field": "m_value"
     }
   ],
   "skipFieldNames": [
