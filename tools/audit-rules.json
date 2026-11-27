@@ -367,6 +367,35 @@
       "label": "UI消息常量",
       "dir": "message",
       "field": "m_value"
+    },
+    {
+      "label": "角色关系描述",
+      "file": "character_connection_data.json",
+      "field": "Text",
+      "nested": "Datas"
+    },
+    {
+      "label": "角色关系标签",
+      "file": "character_connection_data.json",
+      "field": "Type",
+      "nested": "Datas"
+    },
+    {
+      "label": "Roguelike事件选项",
+      "file": "rogue_event_story_data.json",
+      "field": "label",
+      "nested": "commands"
+    },
+    {
+      "label": "进度奖励公告",
+      "file": "progress_reward_table_data.json",
+      "field": "Message",
+      "nested": "Datas.TierRewardData"
+    },
+    {
+      "label": "敌人名",
+      "dir": "enemy",
+      "field": "charaName"
     }
   ],
   "skipFieldNames": [

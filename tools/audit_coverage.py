@@ -125,17 +125,31 @@ def main():
         except Exception:
             continue
         field = c["field"]
-        nested = c.get("nested")          # 可选：记录里再嵌一层数组（如 login_bonus_cell.dayData[]）
+        nested = c.get("nested")          # 可选：记录里再嵌一层或多层（如 Datas / Datas.TierRewardData）
         vals, seen = [], set()
+
+        def iter_items(rec):
+            """按 nested 路径（点号分隔）展开出待检查的对象列表。"""
+            if not nested:
+                return [rec]
+            level = [rec]
+            for seg in str(nested).split("."):
+                nxt = []
+                for obj in level:
+                    if not isinstance(obj, dict):
+                        continue
+                    sub = obj.get(seg)
+                    if isinstance(sub, list):
+                        nxt.extend(x for x in sub if isinstance(x, dict))
+                    elif isinstance(sub, dict):
+                        nxt.append(sub)
+                level = nxt
+            return level
+
         for r in recs:
             if not isinstance(r, dict):
                 continue
-            containers = r.get(nested) if nested else [r]
-            if not isinstance(containers, list):
-                continue
-            for item in containers:
-                if not isinstance(item, dict):
-                    continue
+            for item in iter_items(r):
                 v = item.get(field)
                 if not isinstance(v, str) or field in skip_fields:
                     continue
