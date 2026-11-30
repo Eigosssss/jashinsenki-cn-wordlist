@@ -1,8 +1,31 @@
-# 邪神战记 词表在线仓库（JashinsenkiNameTranslation 分发源）
+# 邪神战记 词表在线仓库（JashinsenkiZhCN 分发源）
 
-本仓库用于向插件 `JashinsenkiNameTranslation`（v1.4.0 起）分发**角色名与角色档案词表**。
+本仓库用于向插件 `JashinsenkiZhCN`（2.1.x 起；2.0 之前名为 `JashinsenkiNameTranslation`）分发**角色名/档案/界面台词词表、剧情译文包与插件本体**。
 插件启动时按 `RemoteBaseUrl` 拉取 `zh-CN/manifest.json` → 比对/下载 `zh-CN/pack.json`（SHA-256 校验）→ 原子拆包写盘生效。
 
+## 当前版本（2026-11-30）
+
+| 项 | 值 |
+|---|---|
+| 插件 | `JashinsenkiZhCN` **2.1.1**（`plugin/JashinsenkiZhCN.dll`，sha256 `ebef4ca2…98a6`） |
+| 更新补丁 | `JashinsenkiZhCN.Updater` 2.0.0（`patchers/JashinsenkiZhCN.Updater.dll`） |
+| 词表 | 名 703 / 档案 405 / 界面台词 15290（packSha256 `51f4e7fd…737b`） |
+| GUID | `local.jitsu.jashinsenki.zhcn` |
+
+2.1.x 起为**源码重写版**：剧情汉化并入主插件（不再需要独立剧情 Mod），
+并修复「未翻译的日文被套中文字库导致 □」的问题；数据表汉化（Tables）未包含。
+
+### 从 1.10.x 升级的老用户请注意
+
+GUID 与目录名都变了，自动更新可能留下两份插件。建议手动升级：
+
+1. 退出游戏；
+2. 删除 `BepInEx\plugins\JashinsenkiNameTranslation` 整个目录；
+3. 删除 `BepInEx\patchers\JashinsenkiNameTranslation.Updater.dll`；
+4. 删除 `BepInEx\config\local.jitsu.jashinsenki.names.cfg`；
+5. 启动游戏，插件会自动拉取词表与剧情包（约 16MB，首次需联网）。
+
+---
 ## 目录布局（提交到仓库根）
 
 ```
