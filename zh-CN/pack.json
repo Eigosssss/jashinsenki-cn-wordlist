@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-03T11:07:26+08:00",
+  "generatedAt": "2026-12-03T16:39:51+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-03T11:07:26+08:00",
+    "generatedAt": "2026-12-03T16:39:51+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -4938,7 +4938,7 @@
       {
         "Ja": "[白想]イリム",
         "Zh": "[白想]伊莉姆",
-        "Alias": "圣诞蜘蛛",
+        "Alias": "圣诞大小姐",
         "Status": "pack",
         "Note": ""
       },
@@ -4968,7 +4968,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-03T11:07:26+08:00",
+    "generatedAt": "2026-12-03T16:39:51+08:00",
     "entries": [
       {
         "groupId": 1,
