@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-03T10:20:02+08:00",
+  "generatedAt": "2026-12-03T11:07:26+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-03T10:20:02+08:00",
+    "generatedAt": "2026-12-03T11:07:26+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -4910,56 +4910,56 @@
       {
         "Ja": "ヒメリナ・ラリッサ",
         "Zh": "日月菜·拉里萨",
-        "Alias": "",
+        "Alias": "冰弓",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "ヴィーチェ",
         "Zh": "维切",
-        "Alias": "",
+        "Alias": "歌姬",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "リリー＝シェーレ",
         "Zh": "莉莉＝谢蕾",
-        "Alias": "",
+        "Alias": "演员",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "[護霜]フィロス",
         "Zh": "[护霜]菲洛斯",
-        "Alias": "",
+        "Alias": "圣诞女仆",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "[白想]イリム",
         "Zh": "[白想]伊莉姆",
-        "Alias": "",
+        "Alias": "圣诞蜘蛛",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "幻影都市カルコサ",
         "Zh": "幻影都市卡尔科萨",
-        "Alias": "",
+        "Alias": "黄衣城",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "【チュパカブラ娘】チュピナ",
         "Zh": "[卓柏卡布拉娘]丘皮娜",
-        "Alias": "",
+        "Alias": "卓",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "フィネス",
         "Zh": "菲妮丝",
-        "Alias": "",
+        "Alias": "棋盘",
         "Status": "pack",
         "Note": ""
       }
@@ -4968,7 +4968,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-03T10:20:02+08:00",
+    "generatedAt": "2026-12-03T11:07:26+08:00",
     "entries": [
       {
         "groupId": 1,
