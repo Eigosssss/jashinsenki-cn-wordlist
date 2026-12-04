@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-03T16:39:51+08:00",
+  "generatedAt": "2026-12-04T22:20:00+08:00",
   "packFile": "pack.json",
-  "packSha256": "590eb1ad14c36265b9901d1ccbd9398700c10fac7277b76d4dfd93f400ec645a",
+  "packSha256": "81e72b4fdd3c141254c236d0567230eb38a6f443008a7326d6f39f2fe19fa7df",
   "counts": {
     "namesEntries": 708,
     "profilesEntries": 425,
