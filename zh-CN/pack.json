@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-17T11:23:23+08:00",
+  "generatedAt": "2026-12-17T11:42:52+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-17T11:23:23+08:00",
+    "generatedAt": "2026-12-17T11:42:52+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -4966,14 +4966,14 @@
       {
         "Ja": "ネア・ソトース",
         "Zh": "涅亚·索托斯",
-        "Alias": "",
+        "Alias": "02泡泡",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "[燼帝]グラン・ヴェルノ",
         "Zh": "[烬帝]格兰·维尔诺",
-        "Alias": "",
+        "Alias": "女王火龙",
         "Status": "pack",
         "Note": ""
       },
@@ -4989,7 +4989,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-17T11:23:23+08:00",
+    "generatedAt": "2026-12-17T11:42:52+08:00",
     "entries": [
       {
         "groupId": 1,
