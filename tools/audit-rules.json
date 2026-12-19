@@ -627,6 +627,53 @@
       "file": "AdvScene",
       "field": "Arg1",
       "source": "advscene"
+    },
+    {
+      "label": "人类卡名",
+      "file": "increase_human_event_card_data.json",
+      "field": "Name"
+    },
+    {
+      "label": "人类卡说明",
+      "file": "increase_human_event_card_data.json",
+      "field": "Text"
+    },
+    {
+      "label": "刻印能力说明",
+      "file": "engraving_ability_data.json",
+      "field": "text",
+      "nested": "abilityDataList"
+    },
+    {
+      "label": "强化参数说明",
+      "file": "refinforce_parameter_data.json",
+      "field": "text"
+    },
+    {
+      "label": "排行榜分类标签",
+      "file": "server_ranking_category_data.json",
+      "field": "tabLabelText"
+    },
+    {
+      "label": "Rogue超越效果顶栏",
+      "file": "rogue_event_exceed_effect_data.json",
+      "field": "top_message",
+      "nested": "tiers"
+    },
+    {
+      "label": "全员击杀活动名",
+      "file": "everyones_killevent_data.json",
+      "field": "name"
+    },
+    {
+      "label": "全员击杀活动奖励说明",
+      "file": "everyones_killevent_data.json",
+      "field": "box_message"
+    },
+    {
+      "label": "单位名(unit)",
+      "dir": "unit",
+      "field": "charaName"
     }
   ],
   "skipFieldNames": [

@@ -254,10 +254,14 @@ def main():
     # categories 只列「已知类目」。游戏更新若新增了表/字段，审计原来看不见 → 会漏译。
     # 这里扫一遍 data/*.json 的叶子字符串字段：含假名、但 (file, field) 不在 categories 里的，都报出来。
     known = set()
+    known_dirs = set()
     for c in cats:
         if c.get("source") == "advscene":
             continue
-        known.add((("DIR:" + c["dir"]) if c.get("dir") else c.get("file"), c.get("field")))
+        if c.get("dir"):
+            known_dirs.add((c["dir"], c.get("field")))
+        else:
+            known.add((c.get("file"), c.get("field")))
     known.add(("profile_description_data.json", "title"))
     known.add(("profile_description_data.json", "text"))
 
@@ -273,8 +277,10 @@ def main():
                 collect_leaves(x, key, out)
 
     unreg = 0
-    for fp in sorted(glob.glob(os.path.join(data_dir, "*.json"))):
+    master_dir = os.path.dirname(os.path.abspath(data_dir))
+    for fp in sorted(glob.glob(os.path.join(master_dir, "**", "*.json"), recursive=True)):
         fn = os.path.basename(fp)
+        pdir = os.path.basename(os.path.dirname(fp))
         try:
             with open(fp, encoding="utf-8") as f:
                 dd = json.load(f)
@@ -282,15 +288,21 @@ def main():
             continue
         recs = dd.get("records") if isinstance(dd, dict) else dd
         if not isinstance(recs, list):
+            recs = [dd] if isinstance(dd, dict) else []
+        if not recs:
             continue
         acc = {}
         for rr in recs[:3000]:
             if isinstance(rr, dict):
                 collect_leaves(rr, None, acc)
         for fld, vals in acc.items():
-            if (fn, fld) in known:
+            if (fn, fld) in known or (pdir, fld) in known_dirs:
                 continue
-            vals = sorted(vals)
+            if fld in skip_fields:
+                continue
+            vals = sorted(v for v in vals if not v.startswith(skip_prefix) and not ph.search(v))
+            if not vals:
+                continue
             miss = [v for v in vals if norm(v) not in have]
             if not miss:
                 continue

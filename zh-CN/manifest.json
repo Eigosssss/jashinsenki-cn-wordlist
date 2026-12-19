@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-19T23:59:00+08:00",
+  "generatedAt": "2026-12-20T00:30:00+08:00",
   "packFile": "pack.json",
-  "packSha256": "e6c81bd6ec1c57497c4281e04675b5762554662c48566260edb6400651f2b457",
+  "packSha256": "0812fbc88d5a4f386b7d11950da1321a495f980824d2c946314c04745b850b31",
   "counts": {
     "namesEntries": 836,
     "profilesEntries": 437,
-    "extrasEntries": 16100
+    "extrasEntries": 16161
   },
   "game": "rlyehshoujotaix_cl",
   "pluginVersion": "2.1.2",
