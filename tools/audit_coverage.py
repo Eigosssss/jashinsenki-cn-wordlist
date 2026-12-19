@@ -10,6 +10,9 @@
     python tools/audit_coverage.py --master <含 MasterData 的目录>
     python tools/audit_coverage.py --master <目录> --pack zh-CN/pack.json --json
 
+    --master 指向的那层同时含 AdvScene/ 时，会顺带审计「剧情对话人名字」
+    （AdvScene/**/*.book.json 里文本行的 Arg1 列；对照 names 词表）。
+
 依赖：仅 Python 3.8+ 标准库。
 """
 import argparse
@@ -79,6 +82,8 @@ def main():
 
     results = []
     for c in cats:
+        if c.get("source") == "advscene":
+            continue  # 剧情对话人名字：不走 MasterData，见下方单独处理
         # 两种数据形态：
         #   1) data/xxx.json 里的 {records:[{field: ...}]}（可带 nested）
         #   2) 目录形态：message/*.json 每个文件是 {m_Name, m_value}（dir 键）
@@ -190,6 +195,60 @@ def main():
         results.append({"category": "角色档案（标题+正文）", "file": "profile_description_data.json",
                         "field": "title/text", "excluded": False,
                         "total": total, "covered": total - missn, "missing": missn, "samples": samples})
+
+    # ---- 剧情对话人名字（AdvScene 的 Arg1 列）----
+    # 不在 MasterData 里：扫 AdvScene/**/*.book.json 里「文本行」（Command 空 + Text 非空）的 Arg1 列。
+    # 对照的是 names 词表 —— 说话人名走名词表在 UI 层翻译，不写剧情包。
+    adv_category = next((c for c in cats if c.get("source") == "advscene"), None)
+    if adv_category is not None:
+        for adv_root in (os.path.join(a.master, "AdvScene"),
+                         os.path.join(a.master, "MasterData", "..", "AdvScene")):
+            if os.path.isdir(adv_root):
+                break
+        else:
+            adv_root = None
+        if adv_root:
+            vals, seen = [], set()
+            for fp in glob.glob(os.path.join(adv_root, "**", "*.json"), recursive=True):
+                try:
+                    with open(fp, encoding="utf-8") as f:
+                        d = json.load(f)
+                except Exception:
+                    continue
+                if not isinstance(d, dict):
+                    continue
+                for g in (d.get("importGridList") or []):
+                    rows = (g or {}).get("rows") or []
+                    if not rows:
+                        continue
+                    hdr = rows[0].get("strings") or []
+                    if "Arg1" not in hdr or "Text" not in hdr:
+                        continue
+                    i1 = hdr.index("Arg1")
+                    it = hdr.index("Text")
+                    ic = hdr.index("Command") if "Command" in hdr else -1
+                    for r in rows[1:]:
+                        s = r.get("strings") or []
+                        a1 = (s[i1] if i1 < len(s) else "").strip()
+                        tx = s[it] if it < len(s) else ""
+                        cmd = s[ic] if (ic >= 0 and ic < len(s)) else ""
+                        if cmd or not a1 or not tx:
+                            continue
+                        if a1 in seen or a1.startswith(skip_prefix) or ph.search(a1):
+                            continue
+                        if not re.search(r"[ぁ-んァ-ヶ]", a1):
+                            continue
+                        seen.add(a1)
+                        vals.append(a1)
+                pass
+            miss = [v for v in vals if norm(v) not in have]
+            results.append({
+                "category": adv_category.get("label", "剧情对话人名字"),
+                "file": "AdvScene", "field": "Arg1",
+                "excluded": bool(adv_category.get("excluded")),
+                "total": len(vals), "covered": len(vals) - len(miss), "missing": len(miss),
+                "samples": miss[:8],
+            })
 
     if a.json:
         print(json.dumps({"results": results}, ensure_ascii=False, indent=2))
