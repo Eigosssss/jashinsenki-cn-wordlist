@@ -250,6 +250,59 @@ def main():
                 "samples": miss[:8],
             })
 
+    # ---- 未登记字段自检 ----
+    # categories 只列「已知类目」。游戏更新若新增了表/字段，审计原来看不见 → 会漏译。
+    # 这里扫一遍 data/*.json 的叶子字符串字段：含假名、但 (file, field) 不在 categories 里的，都报出来。
+    known = set()
+    for c in cats:
+        if c.get("source") == "advscene":
+            continue
+        known.add((("DIR:" + c["dir"]) if c.get("dir") else c.get("file"), c.get("field")))
+    known.add(("profile_description_data.json", "title"))
+    known.add(("profile_description_data.json", "text"))
+
+    def collect_leaves(v, key, out):
+        if isinstance(v, str):
+            if re.search(r"[ぁ-んァ-ヶ]", v):
+                out.setdefault(key, set()).add(v)
+        elif isinstance(v, dict):
+            for k2, v2 in v.items():
+                collect_leaves(v2, k2, out)
+        elif isinstance(v, list):
+            for x in v:
+                collect_leaves(x, key, out)
+
+    unreg = 0
+    for fp in sorted(glob.glob(os.path.join(data_dir, "*.json"))):
+        fn = os.path.basename(fp)
+        try:
+            with open(fp, encoding="utf-8") as f:
+                dd = json.load(f)
+        except Exception:
+            continue
+        recs = dd.get("records") if isinstance(dd, dict) else dd
+        if not isinstance(recs, list):
+            continue
+        acc = {}
+        for rr in recs[:3000]:
+            if isinstance(rr, dict):
+                collect_leaves(rr, None, acc)
+        for fld, vals in acc.items():
+            if (fn, fld) in known:
+                continue
+            vals = sorted(vals)
+            miss = [v for v in vals if norm(v) not in have]
+            if not miss:
+                continue
+            unreg += 1
+            results.append({
+                "category": "未登记字段:" + str(fld),
+                "file": fn, "field": fld,
+                "excluded": False,
+                "total": len(vals), "covered": len(vals) - len(miss), "missing": len(miss),
+                "samples": miss[:8],
+            })
+
     if a.json:
         print(json.dumps({"results": results}, ensure_ascii=False, indent=2))
         return 0
