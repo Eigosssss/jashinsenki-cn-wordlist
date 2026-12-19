@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-17T11:42:52+08:00",
+  "generatedAt": "2026-12-19T23:11:03+08:00",
   "packFile": "pack.json",
   "packSha256": "a169bed1afaf98fcc7a4aae6274323dc403cd1da200f0378265ecff8e91d1514",
   "counts": {
@@ -10,9 +10,9 @@
     "extrasEntries": 16091
   },
   "game": "rlyehshoujotaix_cl",
-  "pluginVersion": "2.1.1",
+  "pluginVersion": "2.1.2",
   "pluginFile": "plugin/JashinsenkiZhCN.dll",
-  "pluginSha256": "ebef4ca2e06d02fa512b2f538f9ed64bd2d142743bd811254c6a0640c78998a6",
+  "pluginSha256": "8eb4b16c19d5432143eabdf55aa0b4f9f3da16ce34fc6c1f560a798e1a996c94",
   "patcherVersion": "2.0.0",
   "patcherFile": "patchers/JashinsenkiZhCN.Updater.dll",
   "patcherSha256": "c229f747176c423892748d232b49d3eb565c9dbe93f233c70c2d7c451c3e1951"
