@@ -1,21 +1,62 @@
-# 邪神战记 词表在线仓库（JashinsenkiZhCN 分发源）
+# 邪神战记 简体中文 · 词表与插件分发仓库
 
-本仓库用于向插件 `JashinsenkiZhCN`（2.1.x 起；2.0 之前名为 `JashinsenkiNameTranslation`）分发**角色名/档案/界面台词词表、剧情译文包与插件本体**。
-插件启动时按 `RemoteBaseUrl` 拉取 `zh-CN/manifest.json` → 比对/下载 `zh-CN/pack.json`（SHA-256 校验）→ 原子拆包写盘生效。
+本仓库是《邪神战记》简体中文本地化插件的**在线分发源**：词表 / 剧情译文包，以及 PC、安卓两端插件的热更新。
 
-## 当前版本（2026-11-30）
+- **PC 端**：`JashinsenkiZhCN`（BepInEx 6 / IL2CPP）
+- **安卓端**：`JashinsenkiNameTranslation`（MelonLoader）
+
+插件启动时拉取 `zh-CN/manifest.json` → 比对/下载 `zh-CN/pack.json`（SHA-256 校验）→ 原子拆包写盘生效；
+安卓插件另走 `android/manifest.json` 的更新通道。
+
+## 当前版本
 
 | 项 | 值 |
 |---|---|
-| 插件 | `JashinsenkiZhCN` **2.1.1**（`plugin/JashinsenkiZhCN.dll`，sha256 `ebef4ca2…98a6`） |
-| 更新补丁 | `JashinsenkiZhCN.Updater` 2.0.0（`patchers/JashinsenkiZhCN.Updater.dll`） |
-| 词表 | 名 703 / 档案 405 / 界面台词 15290（packSha256 `51f4e7fd…737b`） |
+| PC 插件 | `JashinsenkiZhCN` **2.1.2**（`plugin/JashinsenkiZhCN.dll`，sha256 `8eb4b16c…996c94`） |
+| PC 更新补丁 | `JashinsenkiZhCN.Updater` **2.0.0**（`patchers/JashinsenkiZhCN.Updater.dll`） |
+| 安卓插件 | `JashinsenkiNameTranslation` **4.1.1**（`android/JashinsenkiNameTranslation.dll`，sha256 `d81289d5…c540dfd8`） |
+| 词表 | 角色名 **836** / 档案 **437** / 额外条目 **16161**（packSha256 `0812fbc8…b850b31`） |
 | GUID | `local.jitsu.jashinsenki.zhcn` |
 
-2.1.x 起为**源码重写版**：剧情汉化并入主插件（不再需要独立剧情 Mod），
-并修复「未翻译的日文被套中文字库导致 □」的问题；数据表汉化（Tables）未包含。
+2.1.x 起为源码重写版：剧情汉化并入主插件（不再需要独立剧情 Mod），并修掉「未翻译的日文套中文字库变 □」的问题。
 
-### 从 1.10.x 升级的老用户请注意
+## 目录布局
+
+```
+/
+├─ README.md
+├─ zh-CN/
+│  ├─ manifest.json      ← 清单（schemaVersion / language / packFile / packSha256 / counts / 插件版本与哈希）
+│  └─ pack.json          ← 词表包（names + profiles + extras）
+├─ plugin/               ← PC 插件
+│  ├─ JashinsenkiZhCN.dll              （2.1.x）
+│  └─ JashinsenkiNameTranslation.dll   （1.10.x 旧版，兼容用）
+├─ android/              ← 安卓插件热更新
+│  ├─ JashinsenkiNameTranslation.dll
+│  └─ manifest.json      ← 安卓插件更新清单（channel=android）
+└─ patchers/             ← PC 插件自更新器
+   ├─ JashinsenkiZhCN.Updater.dll
+   └─ JashinsenkiNameTranslation.Updater.dll
+```
+
+## 玩家使用
+
+插件启动后自动按 `RemoteBaseUrl` 检查更新（`zh-CN/manifest.json` 的 `packSha256` / 插件版本变化即触发下载）。
+配置在 `BepInEx\config\local.jitsu.jashinsenki.names.cfg`：
+
+```ini
+[Updates]
+# 公开仓库 raw 直链（main 分支）
+RemoteBaseUrl = https://raw.githubusercontent.com/<用户名>/<仓库名>/main
+
+# 或 CDN 镜像（国内更稳，可选）
+# RemoteBaseUrl = https://cdn.jsdelivr.net/gh/<用户名>/<仓库名>@main
+```
+
+- `RemoteBaseUrl` 留空 = 纯本地；`PreferLocalFiles = true` = 永不联网
+- 本地缺词表时首启会自动拉取；之后 `UpdateOnStartup` 启动检查更新
+
+### 从 1.10.x 升级的老用户
 
 GUID 与目录名都变了，自动更新可能留下两份插件。建议手动升级：
 
@@ -25,60 +66,9 @@ GUID 与目录名都变了，自动更新可能留下两份插件。建议手动
 4. 删除 `BepInEx\config\local.jitsu.jashinsenki.names.cfg`；
 5. 启动游戏，插件会自动拉取词表与剧情包（约 16MB，首次需联网）。
 
----
-## 目录布局（提交到仓库根）
+## 维护说明
 
-```
-<repo>/
-  README.md
-  zh-CN/
-    manifest.json      ← 清单（schemaVersion/language/packFile/packSha256/counts）
-    pack.json          ← 词表包（names + profiles 两个词表对象）
-```
-
-- 每次词表有更新：重跑 `jashinsenki-cn\tools\build-release.ps1`（生成两个文件）→ 提交推送即可；
-- 插件无需改版本号——manifest 的 `packSha256` 变化即触发更新。
-
-## 建仓推送步骤（一次性）
-
-```bash
-# 1) GitHub 新建一个仓库（公开仓库才能用 raw 直链；若私有请用下方 jsdelivr/ghproxy 方案或公开）
-# 2) 本地
-git init <repo>
-cd <repo>
-# 把 release 目录内容拷进来（README.md、zh-CN/）
-git add .
-git commit -m "词表初始发布（names 578 / profiles 320）"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git push -u origin main
-```
-
-## 玩家/使用端配置（BepInEx\config\local.jitsu.jashinsenki.names.cfg）
-
-```ini
-[Updates]
-# 例：公开仓库 raw 直链（main 分支）
-RemoteBaseUrl = https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main
-
-# 或 CDN 镜像（国内更稳，可选）
-# RemoteBaseUrl = https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main
-```
-
-- `RemoteBaseUrl` 留空 = 纯本地（等同旧版行为）；`PreferLocalFiles = true` = 永不联网。
-- 本地缺词表时首启会自动拉取；之后 `UpdateOnStartup` 启动检查更新。
-
-## 本地自测（无需 GitHub）
-
-把 `release\zh-CN` 通过任意静态服务器发布，例如：
-```bash
-python -m http.server 8123 -d F:\DeepSeek\邪神汉化\jashinsenki-cn\release
-```
-cfg `RemoteBaseUrl = http://127.0.0.1:8123` → 启动游戏观察日志：
-- 本地词表被清空时自动拉取并“词表已加载”；
-- 重新生成 pack 后重启会自动更新（日志记录 packSha256）。
-
-## 内容来源
-
-词表由 `F:\DeepSeek\邪神汉化\jashinsenki-cn` 工程管理（抓包→翻译→校对→`data\zh-CN\*.json`），
-构建发布产物命令：`tools\build-release.ps1`。勿手工改本仓库内 pack。
+- 本仓库内的 `zh-CN/pack.json`、`zh-CN/manifest.json` 由词表更新流水线生成并发布（抓包 → 翻译 → 校对 → 构建），**请勿手工修改**。
+- 插件 / 补丁 DLL 由各自源码构建后放入对应目录；manifest 里的哈希由发布流程写入。
+- 插件版本号不需要为了词表更新而改——`packSha256` 变化即触发词表更新。
+- 工程源码、流水线与工作文档在私有仓库维护，本仓库只放分发给插件和玩家拉取的文件。
