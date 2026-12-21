@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-21T14:44:19+08:00",
+  "generatedAt": "2026-12-21T14:49:40+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T14:44:19+08:00",
+    "generatedAt": "2026-12-21T14:49:40+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -5892,7 +5892,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T14:44:19+08:00",
+    "generatedAt": "2026-12-21T14:49:40+08:00",
     "entries": [
       {
         "groupId": 1,
@@ -161010,60 +161010,6 @@
         "zh": "继承者升级",
         "status": "draft",
         "note": "2026-12-21 界面UI prefab"
-      },
-      {
-        "domain": "ui",
-        "kind": "text",
-        "key": "",
-        "ja": "フィールドの空きスペースを好きなだけ選択してください。\n選んだ手札を上フリックすると使用します。\n（選択せずに上フリックすると空振りとなります）",
-        "zh": "请随意选择场上的空位。\n将选中的手牌向上滑动即可使用。\n（不选择直接向上滑动会落空）",
-        "status": "draft",
-        "note": "2026-12-21 拼装串/短说明"
-      },
-      {
-        "domain": "ui",
-        "kind": "text",
-        "key": "",
-        "ja": "半分になるまで失う",
-        "zh": "失去一半为止",
-        "status": "draft",
-        "note": "2026-12-21 拼装串/短说明"
-      },
-      {
-        "domain": "ui",
-        "kind": "text",
-        "key": "",
-        "ja": "合計人数を1枚に置き換える",
-        "zh": "将合计人数替换为1张",
-        "status": "draft",
-        "note": "2026-12-21 拼装串/短说明"
-      },
-      {
-        "domain": "ui",
-        "kind": "text",
-        "key": "",
-        "ja": "手札を1枚選び捨てる",
-        "zh": "选择1张手牌丢弃",
-        "status": "draft",
-        "note": "2026-12-21 拼装串/短说明"
-      },
-      {
-        "domain": "ui",
-        "kind": "text",
-        "key": "",
-        "ja": "1人類カードを好きな数だけ得る",
-        "zh": "获得任意数量的1人类卡",
-        "status": "draft",
-        "note": "2026-12-21 拼装串/短说明"
-      },
-      {
-        "domain": "ui",
-        "kind": "text",
-        "key": "",
-        "ja": "1枚選び失う",
-        "zh": "选择1张失去",
-        "status": "draft",
-        "note": "2026-12-21 拼装串/短说明"
       }
     ]
   }
