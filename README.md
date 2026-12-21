@@ -12,10 +12,10 @@
 
 | 项 | 值 |
 |---|---|
-| PC 插件 | `JashinsenkiZhCN` **2.1.2**（`plugin/JashinsenkiZhCN.dll`，sha256 `8eb4b16c…996c94`） |
+| PC 插件 | `JashinsenkiZhCN` **2.1.5**（`plugin/JashinsenkiZhCN.dll`，sha256 `2d36559a…f0de5677`） |
 | PC 更新补丁 | `JashinsenkiZhCN.Updater` **2.0.0**（`patchers/JashinsenkiZhCN.Updater.dll`） |
-| 安卓插件 | `JashinsenkiNameTranslation` **4.1.1**（`android/JashinsenkiNameTranslation.dll`，sha256 `d81289d5…c540dfd8`） |
-| 词表 | 角色名 **836** / 档案 **437** / 额外条目 **16161**（packSha256 `0812fbc8…b850b31`） |
+| 安卓插件 | `JashinsenkiNameTranslation` **4.1.21**（`android/JashinsenkiNameTranslation.dll`，sha256 `9943ec15…b274b25a`） |
+| 词表 | 角色名 **840** / 档案 **441** / 额外条目 **16749**（packSha256 `c9187b65…95bc6e`） |
 | GUID | `local.jitsu.jashinsenki.zhcn` |
 
 2.1.x 起为源码重写版：剧情汉化并入主插件（不再需要独立剧情 Mod），并修掉「未翻译的日文套中文字库变 □」的问题。
