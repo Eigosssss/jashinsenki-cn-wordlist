@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-21T14:05:40+08:00",
+  "generatedAt": "2026-12-21T14:27:12+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T14:05:40+08:00",
+    "generatedAt": "2026-12-21T14:27:12+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -5892,7 +5892,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T14:05:40+08:00",
+    "generatedAt": "2026-12-21T14:27:12+08:00",
     "entries": [
       {
         "groupId": 1,
@@ -156735,6 +156735,267 @@
         "zh": "人类减半",
         "status": "draft",
         "note": "2026-12-21 人类卡名（纯汉字，补审）"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "残り",
+        "zh": "剩余",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ガイド残り\\n<color=#2c63e1><size=100%>1</color></size>回",
+        "zh": "指南剩余\\n<color=#2c63e1><size=100%>1</color></size>次",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "入力タイプA",
+        "zh": "输入类型A",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "入力タイプB",
+        "zh": "输入类型B",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メッセージ\nメッセージ\nメッセージ",
+        "zh": "消息\n消息\n消息",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クリアタイム",
+        "zh": "通关时间",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ステージX",
+        "zh": "关卡X",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "リザルト",
+        "zh": "结算",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.9>ラウンド</scale>",
+        "zh": "<scale=0.9>回合</scale>",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ゲーム終了",
+        "zh": "游戏结束",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "戻 る",
+        "zh": "返回",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "今回のスコア",
+        "zh": "本次分数",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.9>タイム</scale>",
+        "zh": "<scale=0.9>时间</scale>",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "過去最高スコア:",
+        "zh": "历史最高分:",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "カードUI変更",
+        "zh": "卡牌UI切换",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ラウンドx",
+        "zh": "回合x",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プレイ時間",
+        "zh": "游玩时间",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "xラウンド以内にy人類カードをフィールドに置くとz段階目クリア",
+        "zh": "x回合内将y人类卡放到场上即通关第z阶段",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "捨て札",
+        "zh": "弃牌",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ポイント",
+        "zh": "点数",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "10秒間獲得\nスコア半減",
+        "zh": "10秒内获得\n分数减半",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "踊 る",
+        "zh": "起舞",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ランキング報酬",
+        "zh": "排行榜奖励",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "使用しますか？",
+        "zh": "要使用吗？",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アイテム名",
+        "zh": "道具名",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スタート",
+        "zh": "开始",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "マージ系パズル（仮）",
+        "zh": "合并类拼图（暂定）",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ジャンプゲーム（仮）",
+        "zh": "跳跃游戏（暂定）",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "100億チャレンジ",
+        "zh": "100亿挑战",
+        "status": "draft",
+        "note": "2026-12-21 小游戏 UI prefab"
       }
     ]
   }
