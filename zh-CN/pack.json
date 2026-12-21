@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-21T14:49:40+08:00",
+  "generatedAt": "2026-12-21T15:15:25+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T14:49:40+08:00",
+    "generatedAt": "2026-12-21T15:15:25+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -5892,7 +5892,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T14:49:40+08:00",
+    "generatedAt": "2026-12-21T15:15:25+08:00",
     "entries": [
       {
         "groupId": 1,
@@ -161010,6 +161010,51 @@
         "zh": "继承者升级",
         "status": "draft",
         "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "{0}段階目",
+        "zh": "第{0}阶段",
+        "status": "draft",
+        "note": "2026-12-21 UI prefab 格式模板（数字占位）"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "{0}ラウンド以内に{1}人類カードをフィールドに置くとクリア",
+        "zh": "在{0}回合以内将{1}人类卡放到场上即通关",
+        "status": "draft",
+        "note": "2026-12-21 UI prefab 格式模板（数字占位）"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "{0}ラウンド以内に{1}人類カードをフィールドに置くと{2}段階目クリア",
+        "zh": "在{0}回合以内将{1}人类卡放到场上即通关第{2}阶段",
+        "status": "draft",
+        "note": "2026-12-21 UI prefab 格式模板（数字占位）"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ラウンド{0}",
+        "zh": "回合{0}",
+        "status": "draft",
+        "note": "2026-12-21 UI prefab 格式模板（数字占位）"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ステージ{0}",
+        "zh": "关卡{0}",
+        "status": "draft",
+        "note": "2026-12-21 UI prefab 格式模板（数字占位）"
       }
     ]
   }
