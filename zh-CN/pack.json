@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-21T14:27:12+08:00",
+  "generatedAt": "2026-12-21T14:32:50+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T14:27:12+08:00",
+    "generatedAt": "2026-12-21T14:32:50+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -5892,7 +5892,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T14:27:12+08:00",
+    "generatedAt": "2026-12-21T14:32:50+08:00",
     "entries": [
       {
         "groupId": 1,
@@ -156996,6 +156996,4020 @@
         "zh": "100亿挑战",
         "status": "draft",
         "note": "2026-12-21 小游戏 UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "所有済み",
+        "zh": "已拥有",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "残り:{0}",
+        "zh": "剩余:{0}",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ソート/フィルター",
+        "zh": "排序/筛选",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "所持アーティファクト",
+        "zh": "持有神器",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "リソース名",
+        "zh": "资源名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "必要アーティファクト",
+        "zh": "所需神器",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アーティファクト名",
+        "zh": "神器名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "を1個消費する",
+        "zh": "消耗1个",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキル詳細スキル詳細スキル詳細スキル詳細22\nスキル詳細スキル詳細スキル詳細スキル詳細22\nスキル詳細スキル詳細スキル詳細スキル詳細22",
+        "zh": "技能详情技能详情技能详情技能详情22\n技能详情技能详情技能详情技能详情22\n技能详情技能详情技能详情技能详情22",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキル名",
+        "zh": "技能名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ダウン!",
+        "zh": "倒下!",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ユニット名",
+        "zh": "单位名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.87><cspace=-2>アクティブスキル",
+        "zh": "<scale=0.87><cspace=-2>主动技能",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキルタイプ",
+        "zh": "技能类型",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アクティブスキル名称",
+        "zh": "主动技能名称",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "降臨スキル",
+        "zh": "降临技能",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "パッシブスキル",
+        "zh": "被动技能",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "やり直す",
+        "zh": "重新开始",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サブクラス名",
+        "zh": "副职业名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<cspace=-2>パッシブスキル",
+        "zh": "<cspace=-2>被动技能",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキル名称",
+        "zh": "技能名称",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "邪神スキル",
+        "zh": "邪神技能",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "撤退する",
+        "zh": "撤退",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "奥義スキル名称",
+        "zh": "奥义技能名称",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "パッシブスキル2",
+        "zh": "被动技能2",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "続ける",
+        "zh": "继续",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クエスト情報",
+        "zh": "任务信息",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "効果テキスト",
+        "zh": "效果文本",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキル詳細スキル詳細スキル詳細スキル詳細22\nスキル詳細スキル詳細スキル詳細スキル詳細22",
+        "zh": "技能详情技能详情技能详情技能详情22\n技能详情技能详情技能详情技能详情22",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.7>会心ダメージ抵抗率",
+        "zh": "<scale=0.7>会心伤害抵抗率",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.8>会心ダメージ率",
+        "zh": "<scale=0.8>会心伤害率",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ローグライククエスト",
+        "zh": "Roguelike任务",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "高難易度クエスト",
+        "zh": "高难度任务",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "永劫の幽塔",
+        "zh": "永劫幽塔",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ボタン",
+        "zh": "按钮",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "コンプリート済み",
+        "zh": "已完成",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メンテナンス終了後より～",
+        "zh": "维护结束后~",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "重複ポイントを1入手しました。",
+        "zh": "获得1点重复点数。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "重複<cspace=-0.5>ポ<cspace=-1.5>イ<cspace=-2>ント",
+        "zh": "重<cspace=-0.5>复<cspace=-1.5>点<cspace=-2>数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "コンプリート報酬",
+        "zh": "完成奖励",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "まで",
+        "zh": "至",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "まで引けます",
+        "zh": "可抽至",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ビンゴ一覧",
+        "zh": "宾果一览",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "※ビンゴは",
+        "zh": "※宾果",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "タブ",
+        "zh": "标签页",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャンセル",
+        "zh": "取消",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキル名\nスキル名",
+        "zh": "技能名\n技能名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在、販売中の商品はありません。",
+        "zh": "目前没有在售商品。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキンスキル名",
+        "zh": "皮肤技能名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキル発動時射程が上昇し攻撃力4倍、\n一度だけ周囲の敵にもダメージを与える攻撃",
+        "zh": "技能发动时射程提升、攻击力4倍，\n仅一次会对周围敌人也造成伤害的攻击",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "邪神逆鱗スキル",
+        "zh": "邪神逆鳞技能",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "降臨スキル強化",
+        "zh": "降临技能强化",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "降臨スキル強化をおこないますがよろしいですか？",
+        "zh": "将进行降临技能强化，确定吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "邪神ショット",
+        "zh": "邪神射击",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "邪神ノ咆弾",
+        "zh": "邪神咆哮弹",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "〇日後に挑戦可能",
+        "zh": "〇天后可挑战",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "累計{0}ダメージ",
+        "zh": "累计{0}伤害",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "シナリオ有り挑戦",
+        "zh": "有剧情挑战",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "累計ダメージ報酬",
+        "zh": "累计伤害奖励",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "外す",
+        "zh": "卸下",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クエスト名",
+        "zh": "任务名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキップすると以下の報酬が受け取れます。",
+        "zh": "跳过时可获得以下奖励。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クエスト名1-1",
+        "zh": "任务名1-1",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クリア<cspace=-1>時自動進行",
+        "zh": "通关<cspace=-1>时自动进行",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在の記録",
+        "zh": "当前记录",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー内の全プレイヤーのダメージ累計で報酬獲得",
+        "zh": "按服务器内全体玩家的累计伤害获得奖励",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "目標\nダメージ",
+        "zh": "目标\n伤害",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あなたの最大ダメージ",
+        "zh": "你的最大伤害",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "回<cspace=-3>引<size=20> く",
+        "zh": "抽<cspace=-3>取<size=20> 次",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "日本語入力テスト日本語入力テスト日本語入力テスト日本語入力テスト日本語入力テスト日本語入力テスト",
+        "zh": "日语输入测试日语输入测试日语输入测试日语输入测试日语输入测试日语输入测试",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "回<cspace=-3>引<size=24>く",
+        "zh": "抽<cspace=-3>取<size=24> 次",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ピックアップ設定",
+        "zh": "精选设定",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "優先する",
+        "zh": "优先",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<cspace=0>毎<cspace=1>日5<cspace=-1>時リ<cspace=-1>セ<cspace=-4>ット",
+        "zh": "<cspace=0>每<cspace=1>天5<cspace=-1>点重<cspace=-1>置<cspace=-4>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "消費リソース名",
+        "zh": "消耗资源名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ソート / フィルター",
+        "zh": "排序 / 筛选",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ダイヤ500を消費してレベルリンク枠を開放します。\nよろしいですか？",
+        "zh": "消耗500钻石开启等级链接栏位。\n确定吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "確認メッセージ",
+        "zh": "确认消息",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "2025/12/31まで",
+        "zh": "至 2025/12/31",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "回引く",
+        "zh": "抽",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ライセンス文",
+        "zh": "许可协议",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "明日は以下の報酬が受け取れます。",
+        "zh": "明天可领取以下奖励。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クリアの履歴がありません。",
+        "zh": "没有通关记录。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "パスワードをお忘れの場合は再登録を行ってください。\n連携パスワードは発行24時間有効です。",
+        "zh": "忘记密码时请重新注册。\n关联密码自发布起24小时内有效。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "※同じアカウントと連携したデータが存在しています。",
+        "zh": "※存在已与该账号关联的数据。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プレイ中のデータで上書き",
+        "zh": "用当前游戏数据覆盖",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "連携済みのデータを復元して再開",
+        "zh": "恢复已关联的数据并继续",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "連携データ選択",
+        "zh": "选择关联数据",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "最終ログイン日時",
+        "zh": "最后登录时间",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー",
+        "zh": "服务器",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.80>アーティファクト",
+        "zh": "<scale=0.80>神器",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "すべて外す",
+        "zh": "全部卸下",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "編成するヴァイスを選択してください",
+        "zh": "请选择要编队的维斯",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "編成する枠を選択してください",
+        "zh": "请选择要编成的栏位",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クラス名",
+        "zh": "职业名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "一覧タブ",
+        "zh": "列表标签",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャラクターの入れ替えはステージ２以降の\nステージ最初の「回復ポイント」で可能です",
+        "zh": "角色更换可在第2关以后的\n关卡首个「回复点」进行",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ユニット名ユニット名",
+        "zh": "单位名单位名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "7文字まで入力可能",
+        "zh": "最多可输入7个字符",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プレイヤー編成名を入力してください",
+        "zh": "请输入玩家编队名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.85>ブロック数",
+        "zh": "<scale=0.85>阻挡数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アーティファクトの装備も含める",
+        "zh": "包含神器的装备",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "霊譜がありません",
+        "zh": "没有灵谱",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在HPの5%分の値を攻撃力に加算する現在HPの5%分の値を攻撃",
+        "zh": "将当前HP的5%加算到攻击力上将当前HP的5%用于攻击",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "刻印の霊譜【○○】",
+        "zh": "刻印灵谱【○○】",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "○○が10%上昇",
+        "zh": "○○提升10%",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "【○○】の刻印",
+        "zh": "【○○】的刻印",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "1-1　クエスト名",
+        "zh": "1-1　任务名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "特攻キャラを編成しクエストをクリアすると\n獲得するイベントptが％の分だけ増加します。",
+        "zh": "编入特攻角色并通关任务后，\n获得的活动中获取点数按％增加。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "特攻キャラを編成しクエストをクリアすると\n獲得するイベントptが％の分だけ増加します。\nただし、増加の上限は100％となります。",
+        "zh": "编入特攻角色并通关任务后，\n获得的活动中获取点数按％增加。\n但增加上限为100％。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クエスト一覧",
+        "zh": "任务一览",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.8>1回の最高討伐数</scale>",
+        "zh": "<scale=0.8>单次最高讨伐数</scale>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "みんなで300,000,000体討伐",
+        "zh": "大家协力讨伐300,000,000只",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "報酬はそれぞれ1度だけ入手します。\n1回の最高討伐数の報酬は、スキップでは入手することができません。",
+        "zh": "各奖励仅可领取一次。\n单次最高讨伐数奖励无法通过跳过获得。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "イベントは終了しました",
+        "zh": "活动已结束",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "当たり報酬数",
+        "zh": "中奖奖励数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "表示できるクエストがありません",
+        "zh": "没有可显示的任务",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "本日の残り回復可能回数 n回",
+        "zh": "今日剩余可回复次数 n次",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あと300体で「神煌結晶 ×100」獲得",
+        "zh": "再讨伐300只获得「神煌结晶 ×100」",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "残り報酬数",
+        "zh": "剩余奖励数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "BOXリセット",
+        "zh": "BOX重置",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "極級クリアで開放",
+        "zh": "通关极级后开放",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あと100体で「神煌結晶 ×100」獲得",
+        "zh": "再讨伐100只获得「神煌结晶 ×100」",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "報酬はありません",
+        "zh": "没有奖励",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "残り挑戦回数：",
+        "zh": "剩余挑战次数：",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "1回の最高討伐数",
+        "zh": "单次最高讨伐数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在のみんなの討伐数：",
+        "zh": "当前大家的讨伐数：",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "続けて引く",
+        "zh": "连续抽取",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.8>みんなの討伐数</scale>",
+        "zh": "<scale=0.8>大家的讨伐数</scale>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "これまでの討伐数合計",
+        "zh": "至今累计讨伐数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ニャルラトホテプ陣営",
+        "zh": "奈亚拉托提普阵营",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "みんなの討伐数",
+        "zh": "大家的讨伐数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "BOXガチャを引く",
+        "zh": "抽取BOX扭蛋",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ドリーム",
+        "zh": "梦幻",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ナイトメア",
+        "zh": "噩梦",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ファンタズマ",
+        "zh": "幻影",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "外部リンク",
+        "zh": "外部链接",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "FAQタイトル",
+        "zh": "FAQ标题",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.7>お問い合わせ",
+        "zh": "<scale=0.7>联系我们",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プレイヤーIDを入力",
+        "zh": "输入玩家ID",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プロフィールのコメントに合わせて22文字目で改行される幅に設定する",
+        "zh": "将宽度设为与个人资料评语一致、第22个字换行",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "レアリティ別提供割合",
+        "zh": "按稀有度提供概率",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ピース+",
+        "zh": "碎片+",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "覚醒<size=15>ptアップ</size>",
+        "zh": "觉醒<size=15>pt提升</size>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ステップ数",
+        "zh": "步数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "◯◯を◯個消費してガチャを◯回引きます\nよろしいですか？",
+        "zh": "将消耗◯个◯◯进行◯次扭蛋抽取\n确定吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "もう一度引く",
+        "zh": "再抽一次",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ガチャ詳細",
+        "zh": "扭蛋详情",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "設定されたヴァイスの提供割合が上昇します",
+        "zh": "已设定维斯的提供概率上升",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "設定ヴァイス",
+        "zh": "设定维斯",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "召喚へ",
+        "zh": "前往召唤",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ガチャ詳細 / 注意事項",
+        "zh": "扭蛋详情 / 注意事项",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャラクター名※※※",
+        "zh": "角色名※※※",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "個別の提供割合は、小数点2位以上を表示しているため\nレアリティ別の合計値、または全体の合計値が100％にならない場合がございます。",
+        "zh": "个别提供概率显示至小数点后两位以上，\n因此按稀有度合计值或总体合计值可能不到100％。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ヴァイス一覧",
+        "zh": "维斯一览",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "おまけで獲得可能なヴァイス",
+        "zh": "可作为赠品获得的维斯",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.9%>ギルドランキング</scale>",
+        "zh": "<scale=0.9%>公会排行</scale>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド作成",
+        "zh": "创建公会",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド管理",
+        "zh": "公会管理",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "リーダーを譲渡しますか？",
+        "zh": "要转让会长吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "必要プレイヤーLv",
+        "zh": "所需玩家Lv",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "告知の変更",
+        "zh": "修改公告",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルドを解散しますか？",
+        "zh": "要解散公会吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "上位ギルド",
+        "zh": "上位公会",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド名変更",
+        "zh": "公会改名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "申請済み",
+        "zh": "已申请",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルドメンバー加入申請承認・却下",
+        "zh": "公会成员加入申请批准/拒绝",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド作成確認",
+        "zh": "创建公会确认",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルドメンバー",
+        "zh": "公会成员",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "12文字まで入力可能",
+        "zh": "最多可输入12个字符",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "条件一致のみ表示",
+        "zh": "仅显示符合条件的",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルドを脱退しますか？",
+        "zh": "要退出公会吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "※解散後、次のギルドへの申請が可能になるまで\n〇時間のクールタイムが発生します",
+        "zh": "※解散后，到可申请下一个公会为止\n将产生〇小时冷却时间",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド解散",
+        "zh": "解散公会",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メンバー除名",
+        "zh": "成员除名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルドコード",
+        "zh": "公会代码",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "※脱退後、次のギルドへの申請が可能になるまで\n〇時間のクールタイムが発生します",
+        "zh": "※退出后，到可申请下一个公会为止\n将产生〇小时冷却时间",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "次 へ",
+        "zh": "下一步",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド詳細",
+        "zh": "公会详情",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "告知内容を入力してください",
+        "zh": "请输入公告内容",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド再開まで",
+        "zh": "距离公会重启",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在のギルド名",
+        "zh": "当前公会名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド脱退",
+        "zh": "退出公会",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "変更後のギルド名を入力してください",
+        "zh": "请输入更改后的公会名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メンバー",
+        "zh": "成员",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "除名するメンバー",
+        "zh": "要除名的成员",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "◯◯するメンバー",
+        "zh": "要◯◯的成员",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド名変更確認",
+        "zh": "公会改名确认",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "所属ギルドのダメージ",
+        "zh": "所属公会伤害",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド告知",
+        "zh": "公会公告",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド検索",
+        "zh": "搜索公会",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルドコードを入力",
+        "zh": "输入公会代码",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "リーダー譲渡",
+        "zh": "转让会长",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "下記ギルド名に変更します。よろしいですか？",
+        "zh": "将更改为以下公会名。确定吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "譲渡するメンバー",
+        "zh": "要转让的成员",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルドを作成します。よろしいですか？",
+        "zh": "将创建公会。确定吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メンバーを除名しますか？",
+        "zh": "要除名成员吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "全角100文字まで入力可能",
+        "zh": "最多可输入全角100字",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "加入に必要なプレイヤーLvを設定",
+        "zh": "设定加入所需玩家Lv",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド一覧",
+        "zh": "公会一览",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メンバー数",
+        "zh": "成员数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド名を入力してください",
+        "zh": "请输入公会名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "エルダーパワー\n残り使用回数",
+        "zh": "远古之力\n剩余使用次数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在の名前",
+        "zh": "当前名字",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "報酬受取期間：2025/12/31まで",
+        "zh": "奖励领取期限：至2025/12/31",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "新しい名前を入力してください",
+        "zh": "请输入新名字",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "フッター名",
+        "zh": "页脚名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "2026/2/1 11:00 まで",
+        "zh": "至 2026/2/1 11:00",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャラクター台詞最大１行全角１８文字\nフォント名：FOT-ロダンPRONB\n24pt",
+        "zh": "角色台词最多1行全角18字符\n字体：FOT-ロダンPRONB\n24pt",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "名前を入力してください",
+        "zh": "请输入名字",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "これはサンプルテキストです。\nテキストのスピードやウインドウ不透明度を\n調整することができます。",
+        "zh": "这是示例文本。\n可以调整文本速度\n与窗口不透明度。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "実行回数を選択してください",
+        "zh": "请选择执行次数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "使用期限が近付いているアイテムを所持しています\n期限切れにご注意ください",
+        "zh": "持有即将到期的道具\n请注意过期",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アイテム名○○○○○○○○",
+        "zh": "道具名○○○○○○○○",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "レベルリンクを解除します。\n24時間後、枠にユニットを設定できるようになります。",
+        "zh": "解除等级链接。\n24小时后，栏位可设置单位。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "リンクキャラ選択",
+        "zh": "选择链接角色",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャラ枠数",
+        "zh": "角色栏位数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ヴァイス選択",
+        "zh": "选择维斯",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "通常メール",
+        "zh": "普通邮件",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "重要メール",
+        "zh": "重要邮件",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メール本文",
+        "zh": "邮件正文",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メール件名",
+        "zh": "邮件标题",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メッセージ",
+        "zh": "消息",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<cspace=-1>ミッ<cspace=-2>ショ<cspace=0>ンを<cspace=1>達<cspace=0>成しま<cspace=1>し<cspace=0>た！\n<size=14><cspace=-2.5>ミ<cspace=-1>ッシ<cspace=-1.5>ョ<cspace=0>ン<cspace=-0.5>ページ<cspace=0>から受け取<cspace=-2>り<cspace=-1.5>ましょう",
+        "zh": "<cspace=-1>任<cspace=-2>务<cspace=0>已<cspace=1>完<cspace=0>成<cspace=1>！\n<size=14><cspace=-2.5>请<cspace=-1>在<cspace=-1.5>任<cspace=0>务<cspace=-0.5>页<cspace=0>面<cspace=-2>领<cspace=-1.5>取",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "残り時間 :",
+        "zh": "剩余时间 :",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "挑戦する",
+        "zh": "挑战",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "購入後即座に獲得",
+        "zh": "购买后立即获得",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "残り時間:",
+        "zh": "剩余时间:",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "新しいミッションが開放されました！",
+        "zh": "新任务已开放！",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "残り時間：",
+        "zh": "剩余时间：",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ミッションコンプリート！",
+        "zh": "任务完成！",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あと110日",
+        "zh": "还剩110天",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "マイページユニット選択",
+        "zh": "主页单位选择",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "マイページキャラ",
+        "zh": "主页角色",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "拠点ヴァイス選択",
+        "zh": "据点维斯选择",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "お知らせタイトル",
+        "zh": "公告标题",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.9>アップデート",
+        "zh": "<scale=0.9>更新",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.9>メンテナンス",
+        "zh": "<scale=0.9>维护",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "イベント一覧",
+        "zh": "活动一览",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.8>キャンペーン",
+        "zh": "<scale=0.8>活动",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "2025/12/31 まで",
+        "zh": "至 2025/12/31",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャンペーン",
+        "zh": "活动",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アップデート",
+        "zh": "更新",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ウィンドウ透明度",
+        "zh": "窗口透明度",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "カメラ表現",
+        "zh": "镜头表现",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "オート速度【待ち時間2.00秒】",
+        "zh": "自动速度【等待时间2.00秒】",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "エフェクトの表示",
+        "zh": "特效显示",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "エルダーショット初回自動発動",
+        "zh": "远古射击首次自动发动",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ボイス優先",
+        "zh": "语音优先",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "オーバースキル初回自動発動",
+        "zh": "终极技能首次自动发动",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "撤退/やり直し",
+        "zh": "撤退/重新开始",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "テキスト優先",
+        "zh": "文本优先",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "オート時テキスト送りタイミング",
+        "zh": "自动时文本推进时机",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "テキストスピード",
+        "zh": "文本速度",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "エルダーパワー初回自動発動",
+        "zh": "远古之力首次自动发动",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ローグライク",
+        "zh": "Roguelike",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "コスチューム名",
+        "zh": "服装名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "全角60文字まで入力可能",
+        "zh": "最多可输入全角60字",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "コメント編集",
+        "zh": "编辑评语",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "リネーム",
+        "zh": "重命名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プロフィールアイコン変更",
+        "zh": "更改个人图标",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プレイヤー\nIDコピー",
+        "zh": "玩家\nID复制",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー名称",
+        "zh": "服务器名称",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ギルド情報",
+        "zh": "公会信息",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プレイヤー名変更確認",
+        "zh": "玩家改名确认",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "コメントを入力してください",
+        "zh": "请输入评语",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "変更したプレイヤー名",
+        "zh": "更改后的玩家名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "コメント\n編集",
+        "zh": "评语\n编辑",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "変更後のプレイヤー名を入力してください",
+        "zh": "请输入更改后的玩家名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あなたの順位",
+        "zh": "你的排名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "集計まで",
+        "zh": "距离统计",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "履歴がありません",
+        "zh": "没有记录",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "次回更新まで",
+        "zh": "距离下次更新",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "獲得した★の総数",
+        "zh": "获得★总数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ランク確認",
+        "zh": "确认等级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在のランク",
+        "zh": "当前等级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あらすじ",
+        "zh": "概要",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "出現クエスト",
+        "zh": "出现任务",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "受け取り",
+        "zh": "领取",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "最大ランクです",
+        "zh": "已是最高等级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "高速バトル",
+        "zh": "快速战斗",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クエスト  0122",
+        "zh": "任务  0122",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "第n章タイトル",
+        "zh": "第n章标题",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "派遣先タイトル",
+        "zh": "派遣地标题",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クエスト進行度",
+        "zh": "任务进度",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "自動周回する回数を選択してください。",
+        "zh": "请选择自动周回次数。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アイテムを獲得していません",
+        "zh": "未获得道具",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "派遣選択時に確認を表示",
+        "zh": "选择派遣时显示确认",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クエスト効果詳細",
+        "zh": "任务效果详情",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "放置報酬受け取り",
+        "zh": "领取放置奖励",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "追加で下記の報酬を獲得する可能性があります。",
+        "zh": "可能额外获得以下奖励。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アーティファクト詳細",
+        "zh": "神器详情",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "次のランク",
+        "zh": "下一等级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "次のランクアップまで",
+        "zh": "距离下次升级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "派遣ランク確認",
+        "zh": "派遣等级确认",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "2時間分の放置報酬を即座に獲得できます。\n高速バトルを行いますか？",
+        "zh": "可立即获得2小时的放置奖励。\n要进行快速战斗吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ランクアップ条件のミッション",
+        "zh": "升级条件任务",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "全ての敵に1500の魔法ダメージを与え、大きく後退させる\n戦闘中２回まで使用可能",
+        "zh": "对所有敌人造成1500魔法伤害并大幅击退\n战斗中最多可使用2次",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.7>城壁スキル変更",
+        "zh": "<scale=0.7>城墙技能变更",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スキル説明文",
+        "zh": "技能说明文",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "次に解放される内容",
+        "zh": "下一个解锁内容",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "城壁スキル",
+        "zh": "城墙技能",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "城壁スキル名",
+        "zh": "城墙技能名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.8>レベルMAX",
+        "zh": "<scale=0.8>等级MAX",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ユニットの強化",
+        "zh": "单位强化",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "チャレンジ報酬画面で報酬を受け取ることができます",
+        "zh": "可在挑战奖励画面领取奖励",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "邪神の加護強化",
+        "zh": "邪神加护强化",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "今回の総討伐数：",
+        "zh": "本次总讨伐数：",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "チャレンジ報酬 レベルアップ",
+        "zh": "挑战奖励 升级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "今回の記録：",
+        "zh": "本次记录：",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=1>次に進む</scale>",
+        "zh": "<scale=1>下一步</scale>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャラ名",
+        "zh": "角色名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ローグVS精鋭1",
+        "zh": "Roguelike VS 精锐1",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "コンテンツ開放",
+        "zh": "内容开放",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.65>ダメージレポート",
+        "zh": "<scale=0.65>伤害报告",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "実績から報酬を受け取ることができます",
+        "zh": "可从成就中领取奖励",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "× スキップ：",
+        "zh": "× 跳过：",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.93>クリア時自動進行",
+        "zh": "<scale=0.93>通关时自动进行",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "各種ガチャ",
+        "zh": "各类扭蛋",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "進化銀の剣と進化帝国騎士の手甲と進化黒蓮を解放しました",
+        "zh": "已解锁进化银之剑、进化帝国骑士护手与进化黑莲",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.95>エクシード成功数",
+        "zh": "<scale=0.95>Exceed成功数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アップグレード",
+        "zh": "升级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "他のテーマを探索中のため探索不可",
+        "zh": "正在探索其他主题，无法探索",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "恩寵を１つ選ぶ",
+        "zh": "选择1个恩宠",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.93>使用確認スキ<cspace=-2>ップ",
+        "zh": "<scale=0.93>使用确认跳<cspace=-2>过",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スチル名",
+        "zh": "立绘名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "「深淵の加護」で開放",
+        "zh": "通过「深渊加护」开放",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "決戦スキップ",
+        "zh": "决战跳过",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "エクシード成功数",
+        "zh": "Exceed成功数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.91>獲得チャレンジpt",
+        "zh": "<scale=0.91>获得挑战pt",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "最大グレードの恩寵",
+        "zh": "最高品阶恩宠",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "カテゴリ名",
+        "zh": "分类名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ボーナス名",
+        "zh": "增益名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アーティファクトを１つ選ぶ",
+        "zh": "选择1个神器",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "テーマ説明文テーマ説明文テーマ説明文\nテーマ説明文テーマ説明文テーマ説明文\nテーマ説明文テーマ説明文テーマ説明文",
+        "zh": "主题说明文主题说明文主题说明文\n主题说明文主题说明文主题说明文\n主题说明文主题说明文主题说明文",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "選択肢の文章\n<size=0.8em>選択肢の文章</size>",
+        "zh": "选项文本\n<size=0.8em>选项文本</size>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "エクシードバトルに勝利したので以降の全バトルの\nアーティファクトのドロップ率が上昇します",
+        "zh": "已赢得Exceed战斗，之后所有战斗的\n神器掉落率上升",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ボーナスを1つ選択",
+        "zh": "选择1个增益",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "次に進む",
+        "zh": "下一步",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "yyyy/mm/dd\nメンテで公開",
+        "zh": "yyyy/mm/dd\n维护后公开",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アイテム説明",
+        "zh": "道具说明",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "カミの理を裂き、天の秩序に抗うための、刹那の権能\nこの力は永遠ではない\nゆえにこそ、汝は“カミすら届かぬ領域”へ手を伸ばせる",
+        "zh": "为撕裂神之法则、反抗天之秩序而生的刹那权能\n这份力量并非永恒\n正因如此，你才得以将手伸向“连神都无法触及的领域”",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "探索を諦める",
+        "zh": "放弃探索",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "スチル",
+        "zh": "立绘",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "獲得した加護pt",
+        "zh": "获得的加护pt",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "エルダーパワーの総使用回数は３回までです\nモード内イベントで回数を回復することも可能\nですが、使用タイミングに注意してください",
+        "zh": "远古之力总使用次数最多3次\n也可通过模式内事件回复次数\n但请注意使用时机",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "確認メッセージ\n確認メッセージ",
+        "zh": "确认消息\n确认消息",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "万物の創造主が目覚め、汝の名をかすかに呼んだ\nアザトースの恩寵は、今、汝の器へと滴り落ちる\n理解を捨て脈動する宇宙の鼓動に身を委ねよ",
+        "zh": "万物的创造主苏醒，依稀呼唤着你的名字\n阿撒托斯的恩宠，此刻正滴入你的容器\n舍弃理解，将自身托付给脉动的宇宙心跳吧",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "今週のスキップ回数が上限に達しました",
+        "zh": "本周跳过次数已达上限",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "高難度クリアで解放",
+        "zh": "高难度通关后开放",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "今週のスキップ回数",
+        "zh": "本周跳过次数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "テキスト表示",
+        "zh": "文本显示",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "週毎の最大スキップ回数",
+        "zh": "每周最大跳过次数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在選択中のテーマ",
+        "zh": "当前选择主题",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "テーマタイトル画像",
+        "zh": "主题标题图",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "挑戦中に邪神は入れ替えできません",
+        "zh": "挑战中无法更换邪神",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "エクシード特攻",
+        "zh": "Exceed特攻",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "報酬Lvはチャレンジpt獲得で上昇",
+        "zh": "奖励Lv通过获得挑战pt提升",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "チャレンジ報酬を達成して\n<color=#FFEFAD>★★</color>テトラ   を入手しよう！\n<scale=0.92>ノーデンスを撃破し、真のエンディングを目指せ！</scale>",
+        "zh": "完成挑战奖励\n<color=#FFEFAD>★★</color>泰特拉   入手！\n<scale=0.92>击败诺登斯，迈向真结局！</scale>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "7/10 11:00 まで",
+        "zh": "至 7/10 11:00",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "チャレンジ報酬を達成して\n<color=#FFEFAD>★★</color>ルオシェン   を入手しよう！\n<scale=0.92>ゼウスを撃破し、真のエンディングを目指せ！</scale>",
+        "zh": "完成挑战奖励\n<color=#FFEFAD>★★</color>罗申   入手！\n<scale=0.92>击败宙斯，迈向真结局！</scale>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "9/11 11:00 まで",
+        "zh": "至 9/11 11:00",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "・<indent=1em>1つのシリアルコードによる特典入手は1回限りとなります。</indent>\n・<indent=1em>一定時間内に無効なシリアルコードを5回連続で入力した場合、\n1時間入力ができなくなります。</indent>",
+        "zh": "・<indent=1em>每个序列码的奖励仅可领取一次。</indent>\n・<indent=1em>在一定时间内连续输入5次无效序列码后，\n将无法输入1小时。</indent>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー内で戦力値が\n初めて100000に到達",
+        "zh": "服务器内战力值\n首次达到100000",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー内で戦力値が初めて10000に到達",
+        "zh": "服务器内战力值首次达到10000",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "戻る",
+        "zh": "返回",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャラ名※※※※※※",
+        "zh": "角色名※※※※※※",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<cspace=-1>まで",
+        "zh": "<cspace=-1>至",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "次へ",
+        "zh": "下一步",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あと10日",
+        "zh": "还有10天",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "無料ウィークリーパック4000",
+        "zh": "免费周礼包4000",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "受取済み",
+        "zh": "已领取",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "パック&原石",
+        "zh": "礼包&原石",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "所持DMMポイント",
+        "zh": "持有DMM点数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "オートバトルの獲得プレイヤーEXPにボーナス",
+        "zh": "自动战斗获得的玩家EXP有加成",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "所持限界数以上は交換できません。",
+        "zh": "超过持有上限无法交换。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "チャージ",
+        "zh": "充值",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "売り切れ",
+        "zh": "已售罄",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あと〇〇日",
+        "zh": "还剩〇〇天",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "※ポイントが不足しています",
+        "zh": "※点数不足",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "購入後すぐに獲得",
+        "zh": "购买后立即获得",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "VIP累計〇〇で獲得",
+        "zh": "VIP累计〇〇获得",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "更新まで",
+        "zh": "距离更新",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.85>パック&原石購入",
+        "zh": "<scale=0.85>礼包&原石购买",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "終了まで",
+        "zh": "距离结束",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アイテムを交換しますか？",
+        "zh": "要交换道具吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "必要DMMポイント",
+        "zh": "所需DMM点数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ストーリー名",
+        "zh": "故事名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ストーリーを再生しますか？",
+        "zh": "要播放故事吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "誰かの手記",
+        "zh": "某人的手记",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "第◯話    タイトル名～～～",
+        "zh": "第◯话    标题名～～～",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "最近のログイン",
+        "zh": "最近登录",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<cspace=0>初回<cspace=-2.5>ダ<cspace=-2>ウ<cspace=-1.6>ンロ<cspace=-4>ード",
+        "zh": "<cspace=0>初<cspace=-2.5>次<cspace=-2>下<cspace=-1.6>载<cspace=-4>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー状態",
+        "zh": "服务器状态",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<indent=-7%><cspace=-3>ダウンロ<cspace=-8>ード",
+        "zh": "<indent=-7%><cspace=-3>下<cspace=-8>载",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ゲームに必要なデータをダウンロードします。\n\nダウンロードサイズ: {0}\n\n<size=16>\n※ボイスなど一部のデータは必要に応じて都度ダウンロードされます。\n※ご利用の環境によってはダウンロードに時間がかかる場合があります。\nWi-Fi環境での実行をおすすめいたします。\n</size>",
+        "zh": "将下载游戏所需的数据。\n\n下载大小: {0}\n\n<size=16>\n※语音等部分数据会按需逐个下载。\n※根据您的使用环境，下载可能需要较长时间。\n建议在Wi-Fi环境下进行。\n</size>",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ユーザー名",
+        "zh": "用户名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メンテ",
+        "zh": "维护",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ゲームに必要なデータをダウンロードします。\n\nダウンロードサイズ: {0}\n\n※ボイスなど一部のデータは必要に応じて都度ダウンロードされます。\n※ご利用の環境によってはダウンロードに時間がかかる場合があります。\nWi-Fi環境での実行をおすすめいたします。",
+        "zh": "将下载游戏所需的数据。\n\n下载大小: {0}\n\n※语音等部分数据会按需逐个下载。\n※根据您的使用环境，下载可能需要较长时间。\n建议在Wi-Fi环境下进行。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー選択",
+        "zh": "服务器选择",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サーバー名",
+        "zh": "服务器名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あああああああ",
+        "zh": "啊啊啊啊啊啊啊",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "クエスト名称",
+        "zh": "任务名称",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "階層クリア報酬",
+        "zh": "通关层数奖励",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "現在のクリア階数{0}\n明日は以下の報酬が受け取れます。",
+        "zh": "当前通关层数{0}\n明天可领取以下奖励。",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "長押しで詳細を確認できます",
+        "zh": "长按可查看详情",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "以下から（抽選で）一つ獲得できます",
+        "zh": "可从以下随机获得1个",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "獲得可能なユニット",
+        "zh": "可获得单位",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "次のレベルまで",
+        "zh": "距离下一等级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "アクティブ",
+        "zh": "主动",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "パッシブ",
+        "zh": "被动",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "パッシブスキル\nA開放",
+        "zh": "被动技能\nA开放",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "上昇ステータス",
+        "zh": "提升属性",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "会心ダメージ+１％",
+        "zh": "会心伤害+１％",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "入手可能クエストがありません",
+        "zh": "没有可获得的任务",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "これ以上強化できません\n「覚醒」で最大レベルが上昇",
+        "zh": "无法继续强化\n「觉醒」可提升最大等级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "好感度ボーナス",
+        "zh": "好感度加成",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "サブクラス",
+        "zh": "副职业",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "使用する",
+        "zh": "使用",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.9>会心ダメージ率",
+        "zh": "<scale=0.9>会心伤害率",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メルファンスキル",
+        "zh": "梅尔凡技能",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "パラメータ",
+        "zh": "参数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "尖鋭な鉄槍",
+        "zh": "尖锐铁枪",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.85>レベルMAX",
+        "zh": "<scale=0.85>等级MAX",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "目標Lvに必要なアイテムを自動で設定します",
+        "zh": "自动设置达到目标Lv所需道具",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ボイス名",
+        "zh": "语音名",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "必要覚醒ポイント",
+        "zh": "所需觉醒点数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "キャッチコピーセリフ",
+        "zh": "宣传语台词",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.8>会心ダメージ抵抗率",
+        "zh": "<scale=0.8>会心伤害抵抗率",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "プロフィールヘッダー",
+        "zh": "个人资料页眉",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "所持覚醒ポイント",
+        "zh": "持有觉醒点数",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "以下ステータスが上昇します。付与しますか?",
+        "zh": "将提升以下属性。要赋予吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "贈る",
+        "zh": "赠送",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "好感度レベル",
+        "zh": "好感度等级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "魔晶の入手場所",
+        "zh": "魔晶获取地点",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "パラメーター(能力値)",
+        "zh": "参数(能力值)",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "メルファンメルファン２",
+        "zh": "梅尔凡梅尔凡２",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "覚醒させますか？",
+        "zh": "要觉醒吗？",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "交流ストーリー1開放",
+        "zh": "交流故事1开放",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "同意する",
+        "zh": "同意",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "ああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ",
+        "zh": "啊啊啊",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "同意しない",
+        "zh": "不同意",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "あああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ",
+        "zh": "啊啊啊",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "<scale=0.86>必要な継承メダル",
+        "zh": "<scale=0.86>所需继承勋章",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "得られる特典",
+        "zh": "可获得特典",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
+      },
+      {
+        "domain": "ui",
+        "kind": "text",
+        "key": "",
+        "ja": "継承者ランクアップ",
+        "zh": "继承者升级",
+        "status": "draft",
+        "note": "2026-12-21 界面UI prefab"
       }
     ]
   }
