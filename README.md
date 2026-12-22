@@ -34,6 +34,8 @@
 ├─ android/              ← 安卓插件热更新
 │  ├─ JashinsenkiNameTranslation.dll
 │  └─ manifest.json      ← 安卓插件更新清单（channel=android）
+├─ fonts/                ← 在线字体（思源宋体 CN Bold，SIL OFL 1.1，随附 LICENSE.txt）
+│  └─ SourceHanSerifCN-Bold.otf
 └─ patchers/             ← PC 插件自更新器
    ├─ JashinsenkiZhCN.Updater.dll
    └─ JashinsenkiNameTranslation.Updater.dll
