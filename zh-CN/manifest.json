@@ -10,9 +10,9 @@
     "extrasEntries": 16749
   },
   "game": "rlyehshoujotaix_cl",
-  "pluginVersion": "2.1.8",
+  "pluginVersion": "2.1.9",
   "pluginFile": "plugin/JashinsenkiZhCN.dll",
-  "pluginSha256": "e36c79f6ed9fbb7018cfcbea1b894f4fad0201323ab837a4dd117847d0665b11",
+  "pluginSha256": "d597e30dfc72265feaa3e121a371cce0b1cc34f3ef0d4290869125e08768add5",
   "patcherVersion": "2.0.0",
   "patcherFile": "patchers/JashinsenkiZhCN.Updater.dll",
   "patcherSha256": "c229f747176c423892748d232b49d3eb565c9dbe93f233c70c2d7c451c3e1951",

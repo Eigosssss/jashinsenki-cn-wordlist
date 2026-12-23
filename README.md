@@ -12,9 +12,9 @@
 
 | 项 | 值 |
 |---|---|
-| PC 插件 | `JashinsenkiZhCN` **2.1.5**（`plugin/JashinsenkiZhCN.dll`，sha256 `2d36559a…f0de5677`） |
+| PC 插件 | `JashinsenkiZhCN` **2.1.9**（`plugin/JashinsenkiZhCN.dll`，sha256 `d597e30d…8768add5`） |
 | PC 更新补丁 | `JashinsenkiZhCN.Updater` **2.0.0**（`patchers/JashinsenkiZhCN.Updater.dll`） |
-| 安卓插件 | `JashinsenkiNameTranslation` **4.1.21**（`android/JashinsenkiNameTranslation.dll`，sha256 `9943ec15…b274b25a`） |
+| 安卓插件 | `JashinsenkiNameTranslation` **4.1.25**（`android/JashinsenkiNameTranslation.dll`，sha256 `6a2f78e0…f0728750`） |
 | 词表 | 角色名 **840** / 档案 **441** / 额外条目 **16749**（packSha256 `c9187b65…95bc6e`） |
 | GUID | `local.jitsu.jashinsenki.zhcn` |
 
