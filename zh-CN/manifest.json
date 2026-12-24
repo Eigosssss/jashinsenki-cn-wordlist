@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-21T15:15:25+08:00",
+  "generatedAt": "2026-12-24T13:38:35+08:00",
   "packFile": "pack.json",
-  "packSha256": "c9187b656c830a98a418e3f7fc38e151350ea1825823bf93f139c98dae95bc6e",
+  "packSha256": "aa4fa695968f781d9430c58a2008e400a7c0b2420120d2c41f134f1045dcde82",
   "counts": {
     "namesEntries": 840,
     "profilesEntries": 441,
@@ -13,10 +13,10 @@
   "pluginVersion": "2.1.9",
   "pluginFile": "plugin/JashinsenkiZhCN.dll",
   "pluginSha256": "d597e30dfc72265feaa3e121a371cce0b1cc34f3ef0d4290869125e08768add5",
-  "patcherVersion": "2.0.0",
-  "patcherFile": "patchers/JashinsenkiZhCN.Updater.dll",
-  "patcherSha256": "c229f747176c423892748d232b49d3eb565c9dbe93f233c70c2d7c451c3e1951",
   "fontFile": "fonts/SourceHanSerifCN-Bold.otf",
   "fontSha256": "4ee555ae58b3d22f6a95c2c494f2c36b7cccfc1d2224635f6461a03756f0e3c1",
-  "fontSize": 12094680
+  "fontSize": 12094680,
+  "patcherVersion": "2.0.0",
+  "patcherFile": "patchers/JashinsenkiZhCN.Updater.dll",
+  "patcherSha256": "c229f747176c423892748d232b49d3eb565c9dbe93f233c70c2d7c451c3e1951"
 }

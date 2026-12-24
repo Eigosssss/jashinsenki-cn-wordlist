@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-21T15:15:25+08:00",
+  "generatedAt": "2026-12-24T13:38:35+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T15:15:25+08:00",
+    "generatedAt": "2026-12-24T13:38:35+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -5316,7 +5316,7 @@
       {
         "Ja": "ノクニル",
         "Zh": "诺克尼尔",
-        "Alias": "",
+        "Alias": "象盾",
         "Status": "pack",
         "Note": "出现 6 次, 场景数 2"
       },
@@ -5892,7 +5892,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-21T15:15:25+08:00",
+    "generatedAt": "2026-12-24T13:38:35+08:00",
     "entries": [
       {
         "groupId": 1,
