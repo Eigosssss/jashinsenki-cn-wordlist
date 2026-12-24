@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-24T13:38:35+08:00",
+  "generatedAt": "2026-12-24T13:42:14+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-24T13:38:35+08:00",
+    "generatedAt": "2026-12-24T13:42:14+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -4980,7 +4980,7 @@
       {
         "Ja": "インフェルナ・ファーン",
         "Zh": "茵菲鲁娜·芬",
-        "Alias": "",
+        "Alias": "骷髅火",
         "Status": "pack",
         "Note": ""
       },
@@ -5892,7 +5892,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-24T13:38:35+08:00",
+    "generatedAt": "2026-12-24T13:42:14+08:00",
     "entries": [
       {
         "groupId": 1,
