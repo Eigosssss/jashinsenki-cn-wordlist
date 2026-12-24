@@ -1,9 +1,9 @@
 {
-  "entryCount": 55024,
-  "generatedAt": "2026-12-17T18:55:49+09:00",
+  "entryCount": 55373,
+  "generatedAt": "2026-12-24T20:43:23+09:00",
   "language": "zh-CN",
   "packFile": "pack.json",
-  "packSha256": "7c92f740121d46ba0886ccd5811a3a326968fd85fe82b76655fe36ac559b6a0b",
-  "sceneCount": 815,
+  "packSha256": "ffa3be36946483e2578748ed9da062428f67f8969678b9d1750cd2a05bc649f5",
+  "sceneCount": 824,
   "schemaVersion": 1
 }
