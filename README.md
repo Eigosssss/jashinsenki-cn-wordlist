@@ -6,15 +6,15 @@
 - **安卓端**：`JashinsenkiNameTranslation`（MelonLoader）
 
 插件启动时拉取 `zh-CN/manifest.json` → 比对/下载 `zh-CN/pack.json`（SHA-256 校验）→ 原子拆包写盘生效；
-安卓插件另走 `android/manifest.json` 的更新通道。
+剧情译文走本仓的 `story/zh-CN/`（不再依赖 lafayas 的上游仓）；安卓插件另走 `android/manifest.json` 的更新通道。
 
 ## 当前版本
 
 | 项 | 值 |
 |---|---|
-| PC 插件 | `JashinsenkiZhCN` **2.1.9**（`plugin/JashinsenkiZhCN.dll`，sha256 `d597e30d…8768add5`） |
+| PC 插件 | `JashinsenkiZhCN` **2.2.0**（`plugin/JashinsenkiZhCN.dll`，sha256 `34b72378…68d82bb2`） |
 | PC 更新补丁 | `JashinsenkiZhCN.Updater` **2.0.0**（`patchers/JashinsenkiZhCN.Updater.dll`） |
-| 安卓插件 | `JashinsenkiNameTranslation` **4.1.25**（`android/JashinsenkiNameTranslation.dll`，sha256 `6a2f78e0…f0728750`） |
+| 安卓插件 | `JashinsenkiNameTranslation` **4.1.26**（`android/JashinsenkiNameTranslation.dll`，sha256 `11aff7e4…ed2973b`） |
 | 词表 | 角色名 **840** / 档案 **441** / 额外条目 **16749**（packSha256 `c9187b65…95bc6e`） |
 | GUID | `local.jitsu.jashinsenki.zhcn` |
 
@@ -36,6 +36,10 @@
 │  └─ manifest.json      ← 安卓插件更新清单（channel=android）
 ├─ fonts/                ← 在线字体（思源宋体 CN Bold，SIL OFL 1.1，随附 LICENSE.txt）
 │  └─ SourceHanSerifCN-Bold.otf
+├─ story/                ← 剧情译文包（2026-12-24 起由本仓维护，原本取自 lafayas/JashinsenkiTranslation）
+│  └─ zh-CN/
+│     ├─ manifest.json
+│     └─ pack.json
 └─ patchers/             ← PC 插件自更新器
    ├─ JashinsenkiZhCN.Updater.dll
    └─ JashinsenkiNameTranslation.Updater.dll
@@ -74,3 +78,4 @@ GUID 与目录名都变了，自动更新可能留下两份插件。建议手动
 - 插件 / 补丁 DLL 由各自源码构建后放入对应目录；manifest 里的哈希由发布流程写入。
 - 插件版本号不需要为了词表更新而改——`packSha256` 变化即触发词表更新。
 - 工程源码、流水线与工作文档在私有仓库维护，本仓库只放分发给插件和玩家拉取的文件。
+- 剧情译文包 `story/zh-CN/{manifest,pack}.json`：2026-12-24 从 `lafayas/JashinsenkiTranslation` 复制而来，之后由本仓自己维护；改译文后需重算 manifest 的 `packSha256` 并同步 `entryCount`/`sceneCount`/`generatedAt`。
