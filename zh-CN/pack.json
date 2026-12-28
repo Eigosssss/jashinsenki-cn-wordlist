@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "language": "zh-CN",
-  "generatedAt": "2026-12-28T10:58:49+08:00",
+  "generatedAt": "2026-12-28T15:52:04+08:00",
   "names": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-28T10:58:49+08:00",
+    "generatedAt": "2026-12-28T15:52:04+08:00",
     "entries": [
       {
         "Ja": "主人公",
@@ -5988,35 +5988,35 @@
       {
         "Ja": "[瑞碧]シャーコット",
         "Zh": "[瑞碧]夏可特",
-        "Alias": "",
+        "Alias": "新年奶龙",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "[彩曙]ラツィーネ",
         "Zh": "[彩曙]拉齐妮",
-        "Alias": "",
+        "Alias": "新年蜘蛛",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "[幻奏]ロフィ",
         "Zh": "[幻奏]洛菲",
-        "Alias": "",
+        "Alias": "新年贯通弓",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "[創雅]ミューゼ",
         "Zh": "[創雅]缪泽",
-        "Alias": "",
+        "Alias": "新年螃蟹",
         "Status": "pack",
         "Note": ""
       },
       {
         "Ja": "[淑雪]ノイシス",
         "Zh": "[淑雪]诺伊希斯",
-        "Alias": "",
+        "Alias": "新年水鸟",
         "Status": "pack",
         "Note": ""
       }
@@ -6025,7 +6025,7 @@
   "profiles": {
     "schemaVersion": 1,
     "language": "zh-CN",
-    "generatedAt": "2026-12-28T10:58:49+08:00",
+    "generatedAt": "2026-12-28T15:52:04+08:00",
     "entries": [
       {
         "groupId": 1,
