@@ -12,14 +12,14 @@
 
 | 项 | 值 |
 |---|---|
-| PC 插件 | `JashinsenkiZhCN` **3.0.0**（`plugin/JashinsenkiZhCN.dll`，sha256 `34c1c585…48ede3f0`） |
+| PC 插件 | `JashinsenkiZhCN` **3.1.0**（`plugin/JashinsenkiZhCN.dll`，sha256 `9908bf5a…2748fb78`） |
 | PC 更新补丁 | `JashinsenkiZhCN.Updater` **2.0.0**（`patchers/JashinsenkiZhCN.Updater.dll`） |
-| 安卓插件 | `JashinsenkiNameTranslation` **5.0.0**（`android/JashinsenkiNameTranslation.dll`，sha256 `2cae6948…4ec40798`） |
+| 安卓插件 | `JashinsenkiNameTranslation` **5.1.0**（`android/JashinsenkiNameTranslation.dll`，sha256 `cb79be90…3a6f0022`） |
 | 词表 | 角色名 **859** / 档案 **461** / 额外条目 **17189**（packSha256 `dc3d0974…598f837c`） |
 | GUID | `local.jitsu.jashinsenki.zhcn` |
 
 2.1.x 起为源码重写版：剧情汉化并入主插件（不再需要独立剧情 Mod），并修掉「未翻译的日文套中文字库变 □」的问题。
-PC 3.0.0 / 安卓 5.0.0 为仅版本号升级，功能内容分别与 2.2.2 / 4.1.28 相同；走热更新，不强制更换 APK。
+PC 3.1.0 / 安卓 5.1.0 新增：启动时若确认汉化插件已是最新版本，也显示“汉化插件已是最新版本”浮窗（10 秒自动关闭）；断网、检查失败或跳过检查不会误报。走热更新，现有用户无需重装 APK。
 
 ## 目录布局
 
