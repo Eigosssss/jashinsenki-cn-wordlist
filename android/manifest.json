@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "channel": "android",
   "platform": "android",
-  "pluginVersion": "5.0.0",
+  "pluginVersion": "5.1.0",
   "pluginFile": "JashinsenkiNameTranslation.dll",
-  "pluginSha256": "2cae694830015f65d7f2eef9f05f15d1f8f5e7261da9cb9c43f8d44b4ec40798",
-  "pluginSize": 139264,
-  "generatedAt": "2026-12-29T17:30:49+08:00"
+  "pluginSha256": "cb79be90c64b38188de48c7be3a52811e022f2c3443e2c41656c1c493a6f0022",
+  "pluginSize": 140288,
+  "generatedAt": "2026-12-29T21:47:07+08:00"
 }
