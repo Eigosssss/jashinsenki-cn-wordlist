@@ -12,13 +12,14 @@
 
 | 项 | 值 |
 |---|---|
-| PC 插件 | `JashinsenkiZhCN` **2.2.0**（`plugin/JashinsenkiZhCN.dll`，sha256 `34b72378…68d82bb2`） |
+| PC 插件 | `JashinsenkiZhCN` **3.0.0**（`plugin/JashinsenkiZhCN.dll`，sha256 `34c1c585…48ede3f0`） |
 | PC 更新补丁 | `JashinsenkiZhCN.Updater` **2.0.0**（`patchers/JashinsenkiZhCN.Updater.dll`） |
-| 安卓插件 | `JashinsenkiNameTranslation` **4.1.26**（`android/JashinsenkiNameTranslation.dll`，sha256 `11aff7e4…ed2973b`） |
-| 词表 | 角色名 **840** / 档案 **441** / 额外条目 **16749**（packSha256 `8326d802…630c5562`） |
+| 安卓插件 | `JashinsenkiNameTranslation` **5.0.0**（`android/JashinsenkiNameTranslation.dll`，sha256 `2cae6948…4ec40798`） |
+| 词表 | 角色名 **859** / 档案 **461** / 额外条目 **17189**（packSha256 `dc3d0974…598f837c`） |
 | GUID | `local.jitsu.jashinsenki.zhcn` |
 
 2.1.x 起为源码重写版：剧情汉化并入主插件（不再需要独立剧情 Mod），并修掉「未翻译的日文套中文字库变 □」的问题。
+PC 3.0.0 / 安卓 5.0.0 为仅版本号升级，功能内容分别与 2.2.2 / 4.1.28 相同；走热更新，不强制更换 APK。
 
 ## 目录布局
 
@@ -29,7 +30,7 @@
 │  ├─ manifest.json      ← 清单（schemaVersion / language / packFile / packSha256 / counts / 插件版本与哈希）
 │  └─ pack.json          ← 词表包（names + profiles + extras）
 ├─ plugin/               ← PC 插件
-│  ├─ JashinsenkiZhCN.dll              （2.1.x）
+│  ├─ JashinsenkiZhCN.dll              （当前 3.0.0）
 │  └─ JashinsenkiNameTranslation.dll   （1.10.x 旧版，兼容用）
 ├─ android/              ← 安卓插件热更新
 │  ├─ JashinsenkiNameTranslation.dll
